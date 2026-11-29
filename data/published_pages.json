@@ -5,8 +5,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "6e0579828993a7de",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "b9bf801134af15e4",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/about/": {
     "url": "/about/",
@@ -437,8 +437,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "3b0aadc043ef7280",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "540aac108764cc95",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/free-llm-apis/": {
     "url": "/free-llm-apis/",
@@ -455,8 +455,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "afd21c8622ea99f5",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "e9fea7ae2409f871",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/models/anthropic-claude-haiku-4-5-batch/": {
     "url": "/models/anthropic-claude-haiku-4-5-batch/",
@@ -536,8 +536,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "6da59a35c74867b9",
-    "lastmod": "2026-11-25T16:07:20Z"
+    "semantic_hash": "adc7391cd7a74664",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/models/deepseek-deepseek-v3-1-terminus/": {
     "url": "/models/deepseek-deepseek-v3-1-terminus/",
@@ -599,8 +599,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "fab911c44587c9ad",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "31e72bc3ef774a7c",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/models/deepseek-deepseek-v4-flash-0731-batch/": {
     "url": "/models/deepseek-deepseek-v4-flash-0731-batch/",
@@ -617,8 +617,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "a35b1514f44f2c9c",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "4ee6c349e14e5896",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/models/deepseek-deepseek-v4-flash-vision-exp/": {
     "url": "/models/deepseek-deepseek-v4-flash-vision-exp/",
@@ -653,8 +653,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "430936b9bd82904e",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "47a29ced18367e55",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/models/dots-studio-dots-3-note-preview-free/": {
     "url": "/models/dots-studio-dots-3-note-preview-free/",
@@ -824,8 +824,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "f1d4fe2e6b91e80e",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "d88a5632043afe1b",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/models/inclusionai-ling-3-2-flash-free/": {
     "url": "/models/inclusionai-ling-3-2-flash-free/",
@@ -905,8 +905,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "ca2b2a735653908f",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "b77d5f9da742929c",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/models/meta-muse-spark-1-3/": {
     "url": "/models/meta-muse-spark-1-3/",
@@ -1130,8 +1130,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "f53c325b9956074e",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "5ca6132678bbd685",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/models/nvidia-nemotron-3-5-lightning-free/": {
     "url": "/models/nvidia-nemotron-3-5-lightning-free/",
@@ -1373,8 +1373,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "de77f3b4f02d1147",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "70f7eb26b57cf820",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/models/openai-gpt-6-1-terra-batch/": {
     "url": "/models/openai-gpt-6-1-terra-batch/",
@@ -1481,8 +1481,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "41eb1c4c5bf61efb",
-    "lastmod": "2026-11-25T09:29:44Z"
+    "semantic_hash": "92fdbbd07e38c29c",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/models/openai-gpt-oss-safeguard-20b/": {
     "url": "/models/openai-gpt-oss-safeguard-20b/",
@@ -1607,8 +1607,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "5ff36f90928387ac",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "15e521ea24a0debf",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/models/qwen-qwen3-235b-a22b-2507/": {
     "url": "/models/qwen-qwen3-235b-a22b-2507/",
@@ -1652,8 +1652,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "b58741bfc4a7f215",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "5cfd8616e98e91e4",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/models/qwen-qwen3-5-122b-a10b/": {
     "url": "/models/qwen-qwen3-5-122b-a10b/",
@@ -1985,8 +1985,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "ce48048ff48ed899",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "95979ab79c8f8347",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/privacy/": {
     "url": "/privacy/",
@@ -2102,8 +2102,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "51d5e8bb66b4ed76",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "0d27c41c2d6827f8",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/repos/decolua-9router/": {
     "url": "/repos/decolua-9router/",
@@ -2210,8 +2210,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "7beea8b0efb1d8ee",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "ffd1d862c5f5c654",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/repos/makazhanalpamys-soup/": {
     "url": "/repos/makazhanalpamys-soup/",
@@ -2435,8 +2435,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "324c836341654b87",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "0e7dd9b8ee498b7f",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/terms/": {
     "url": "/terms/",
@@ -2453,8 +2453,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "8d87e292ce271195",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "fcb662e469c6cd2a",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/tools/api-vs-local-llm-calculator/": {
     "url": "/tools/api-vs-local-llm-calculator/",
@@ -2462,8 +2462,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "25916e224fb12eb0",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "54ed5a3cb732762e",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/tools/llm-translation-cost-calculator/": {
     "url": "/tools/llm-translation-cost-calculator/",
@@ -2471,8 +2471,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "091d42b1f2619199",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "ab335f888d4a7e0f",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/tools/n8n-ai-workflow-cost-calculator/": {
     "url": "/tools/n8n-ai-workflow-cost-calculator/",
@@ -2480,8 +2480,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "5430c2958adcdd40",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "eeeefbbd24f209ae",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/tools/openrouter-cost-calculator/": {
     "url": "/tools/openrouter-cost-calculator/",
@@ -2489,8 +2489,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "d497b06de8cd9407",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "2095b745e4726d4e",
+    "lastmod": "2026-11-29T02:57:46Z"
   },
   "/zero-cost-stack/": {
     "url": "/zero-cost-stack/",

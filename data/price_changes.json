@@ -1,9 +1,90 @@
 {
-  "updated_at": "2026-11-28",
-  "snapshot_days": 5,
+  "updated_at": "2026-11-29",
+  "snapshot_days": 6,
   "first_snapshot_date": "2026-11-24",
   "latest_total_endpoints": 476,
   "events": [
+    {
+      "date": "2026-11-29",
+      "compared_to": "2026-11-28",
+      "type": "price_hike",
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "slug": "moonshotai-kimi-k3-1-pro",
+      "detail": "Input $0.2403 -> $0.253, Output $8.4023 -> $8.8 per 1M"
+    },
+    {
+      "date": "2026-11-29",
+      "compared_to": "2026-11-28",
+      "type": "price_hike",
+      "model_id": "reflection/beam-1.0-501b-a23b",
+      "name": "Reflection: Beam 1.0 501B A23B",
+      "slug": "reflection-beam-1-0-501b-a23b",
+      "detail": "Input $0.25 -> $0.3, Output $1.0 -> $1.0 per 1M"
+    },
+    {
+      "date": "2026-11-29",
+      "compared_to": "2026-11-28",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "slug": "deepseek-deepseek-v4-flash-0731",
+      "detail": "Input $0.0456 -> $0.0456, Output $0.3 -> $0.27 per 1M"
+    },
+    {
+      "date": "2026-11-29",
+      "compared_to": "2026-11-28",
+      "type": "price_hike",
+      "model_id": "z-ai/glm-5.2",
+      "name": "Z.ai: GLM 5.2",
+      "slug": "z-ai-glm-5-2",
+      "detail": "Input $0.62 -> $0.007, Output $2.42 -> $6.8 per 1M"
+    },
+    {
+      "date": "2026-11-29",
+      "compared_to": "2026-11-28",
+      "type": "price_drop",
+      "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "NVIDIA: Nemotron 3 Ultra",
+      "slug": "nvidia-nemotron-3-ultra-550b-a55b",
+      "detail": "Input $0.5 -> $0.5, Output $2.2 -> $2.15 per 1M"
+    },
+    {
+      "date": "2026-11-29",
+      "compared_to": "2026-11-28",
+      "type": "price_hike",
+      "model_id": "~moonshotai/kimi-latest",
+      "name": "MoonshotAI: Kimi Latest",
+      "slug": "moonshotai-kimi-latest",
+      "detail": "Input $0.1824 -> $0.1453, Output $11.0055 -> $12.2894 per 1M"
+    },
+    {
+      "date": "2026-11-29",
+      "compared_to": "2026-11-28",
+      "type": "price_hike",
+      "model_id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "slug": "deepseek-deepseek-v4-pro",
+      "detail": "Input $0.43109 -> $0.89, Output $1.5509 -> $1.5069 per 1M"
+    },
+    {
+      "date": "2026-11-29",
+      "compared_to": "2026-11-28",
+      "type": "price_hike",
+      "model_id": "openai/gpt-oss-20b",
+      "name": "OpenAI: gpt-oss-20b",
+      "slug": "openai-gpt-oss-20b",
+      "detail": "Input $0.03 -> $0.075, Output $0.13 -> $0.3 per 1M"
+    },
+    {
+      "date": "2026-11-29",
+      "compared_to": "2026-11-28",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-r1-0528",
+      "name": "DeepSeek: R1 0528",
+      "slug": "deepseek-deepseek-r1-0528",
+      "detail": "Input $0.571 -> $0.5, Output $2.286 -> $2.18 per 1M"
+    },
     {
       "date": "2026-11-28",
       "compared_to": "2026-11-27",
