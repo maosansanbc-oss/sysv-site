@@ -105,7 +105,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "archived"
+    "status": "active"
   },
   "nvidia-nemotron-3-ultra-550b-a55b-free::particle-ai-particle-1-free": {
     "pair_key": "nvidia-nemotron-3-ultra-550b-a55b-free::particle-ai-particle-1-free",
@@ -114,7 +114,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "archived"
+    "status": "active"
   },
   "nvidia-nemotron-3-5-lightning-free::particle-ai-particle-1-free": {
     "pair_key": "nvidia-nemotron-3-5-lightning-free::particle-ai-particle-1-free",
@@ -123,7 +123,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "archived"
+    "status": "active"
   },
   "nvidia-nemotron-3-5-super-vl-free::particle-ai-particle-1-free": {
     "pair_key": "nvidia-nemotron-3-5-super-vl-free::particle-ai-particle-1-free",
@@ -132,7 +132,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "archived"
+    "status": "active"
   },
   "google-gemma-4-26b-a4b-it-free::particle-ai-particle-1-free": {
     "pair_key": "google-gemma-4-26b-a4b-it-free::particle-ai-particle-1-free",
@@ -141,7 +141,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "archived"
+    "status": "active"
   },
   "google-gemma-4-31b-it-free::particle-ai-particle-1-free": {
     "pair_key": "google-gemma-4-31b-it-free::particle-ai-particle-1-free",
@@ -150,7 +150,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "archived"
+    "status": "active"
   },
   "liquid-lfm-3-1-7b-free::particle-ai-particle-1-free": {
     "pair_key": "liquid-lfm-3-1-7b-free::particle-ai-particle-1-free",
@@ -159,7 +159,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "archived"
+    "status": "active"
   },
   "particle-ai-particle-1-free::recursive-flint-v1-0-free": {
     "pair_key": "particle-ai-particle-1-free::recursive-flint-v1-0-free",

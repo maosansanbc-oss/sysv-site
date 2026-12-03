@@ -5,8 +5,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "70790a9a61d41470",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "23bba6d1feb0da54",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/about/": {
     "url": "/about/",
@@ -14,8 +14,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "dd79b9ce1d4b4cb6",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "532d843bc85e74b9",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/compare/": {
     "url": "/compare/",
@@ -23,8 +23,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "74b4ace0e17b169f",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "4945581b3939501a",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/compare/anthropic-claude-haiku-5-5-vs-deepseek-deepseek-v3-1-terminus/": {
     "url": "/compare/anthropic-claude-haiku-5-5-vs-deepseek-deepseek-v3-1-terminus/",
@@ -119,11 +119,11 @@
   "/compare/baidu-ernie-5-5-flash-preview-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/baidu-ernie-5-5-flash-preview-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "archived",
-    "index_policy": "archived",
+    "status": "active",
+    "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "218500b2a41ecfb6",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "88f6f8841b1045a9",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/compare/deepseek-deepseek-v3-1-terminus-vs-qwen-qwen3-coder-30b-a3b-instruct/": {
     "url": "/compare/deepseek-deepseek-v3-1-terminus-vs-qwen-qwen3-coder-30b-a3b-instruct/",
@@ -317,20 +317,20 @@
   "/compare/google-gemma-4-26b-a4b-it-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/google-gemma-4-26b-a4b-it-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "archived",
-    "index_policy": "archived",
+    "status": "active",
+    "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "05e84e389507c8c6",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "adfdf8925af33e8d",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/compare/google-gemma-4-31b-it-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/google-gemma-4-31b-it-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "archived",
-    "index_policy": "archived",
+    "status": "active",
+    "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "166b9010d7a07b1c",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "d9f6e17f75826abc",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/compare/inclusionai-ling-3-2-flash-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/inclusionai-ling-3-2-flash-free-vs-particle-ai-particle-1-free/",
@@ -338,17 +338,17 @@
     "status": "archived",
     "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "a6ea3690c8f5f914",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "300688626cd2d72a",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/compare/liquid-lfm-3-1-7b-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/liquid-lfm-3-1-7b-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "archived",
-    "index_policy": "archived",
+    "status": "active",
+    "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "9e00055aef3e58ac",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "a4f77f02184514a5",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/compare/mistralai-codestral-2508-vs-qwen-qwen3-coder-30b-a3b-instruct/": {
     "url": "/compare/mistralai-codestral-2508-vs-qwen-qwen3-coder-30b-a3b-instruct/",
@@ -443,29 +443,29 @@
   "/compare/nvidia-nemotron-3-5-lightning-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/nvidia-nemotron-3-5-lightning-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "archived",
-    "index_policy": "archived",
+    "status": "active",
+    "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "ac04736bee76edb3",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "6006ee09331134da",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/compare/nvidia-nemotron-3-5-super-vl-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/nvidia-nemotron-3-5-super-vl-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "archived",
-    "index_policy": "archived",
+    "status": "active",
+    "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "a27f52afbdfdfc68",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "121c4a0e7e60a6f3",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/compare/nvidia-nemotron-3-ultra-550b-a55b-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/nvidia-nemotron-3-ultra-550b-a55b-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "archived",
-    "index_policy": "archived",
+    "status": "active",
+    "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "5fb8ec7e3a78867f",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "eb33295352a16721",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/compare/openai-gpt-4-1-vs-qwen-qwen2-5-vl-72b-instruct/": {
     "url": "/compare/openai-gpt-4-1-vs-qwen-qwen2-5-vl-72b-instruct/",
@@ -491,8 +491,8 @@
     "status": "archived",
     "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "0e876490856f2219",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "fb27028b997465a0",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/contact/": {
     "url": "/contact/",
@@ -509,8 +509,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "35bad6301d8a9aed",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "7f81b16ed05b5062",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/free-llm-apis/": {
     "url": "/free-llm-apis/",
@@ -518,8 +518,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "6458172302ac0b1f",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "e63893a3c0c81cc8",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/": {
     "url": "/models/",
@@ -527,8 +527,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "b3542cdb85417cd4",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "52af4f6b8a53cd40",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/anthropic-claude-haiku-4-5-batch/": {
     "url": "/models/anthropic-claude-haiku-4-5-batch/",
@@ -608,8 +608,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "adc7391cd7a74664",
-    "lastmod": "2026-11-29T02:57:46Z"
+    "semantic_hash": "1cacac67f88f87a5",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/deepseek-deepseek-v3-1-terminus/": {
     "url": "/models/deepseek-deepseek-v3-1-terminus/",
@@ -647,6 +647,15 @@
     "semantic_hash": "3785a906e68afece",
     "lastmod": "2026-11-25T02:16:34Z"
   },
+  "/models/deepseek-deepseek-v4-1-flash-1017-tee/": {
+    "url": "/models/deepseek-deepseek-v4-1-flash-1017-tee/",
+    "page_type": "model_detail",
+    "status": "active",
+    "index_policy": "index",
+    "first_published": "2026-12-03",
+    "semantic_hash": "30516f3e158bfa2b",
+    "lastmod": "2026-12-03T04:34:06Z"
+  },
   "/models/deepseek-deepseek-v4-1-flash-1017/": {
     "url": "/models/deepseek-deepseek-v4-1-flash-1017/",
     "page_type": "model_detail",
@@ -671,8 +680,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "31e72bc3ef774a7c",
-    "lastmod": "2026-11-29T02:57:46Z"
+    "semantic_hash": "6873a44c3130a9c9",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/deepseek-deepseek-v4-flash-0731-batch/": {
     "url": "/models/deepseek-deepseek-v4-flash-0731-batch/",
@@ -689,8 +698,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "4ee6c349e14e5896",
-    "lastmod": "2026-11-29T02:57:46Z"
+    "semantic_hash": "b633a71e2a2e1a93",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/deepseek-deepseek-v4-flash-vision-exp/": {
     "url": "/models/deepseek-deepseek-v4-flash-vision-exp/",
@@ -707,8 +716,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "f8e682f761e9206b",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "856ccbb689a00bec",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/deepseek-deepseek-v4-pro-0813/": {
     "url": "/models/deepseek-deepseek-v4-pro-0813/",
@@ -716,8 +725,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "da19c01fbd429c9b",
-    "lastmod": "2026-12-01T04:07:00Z"
+    "semantic_hash": "da417f909691ba52",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/deepseek-deepseek-v4-pro/": {
     "url": "/models/deepseek-deepseek-v4-pro/",
@@ -725,8 +734,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "bad7288820d6513f",
-    "lastmod": "2026-12-01T04:07:00Z"
+    "semantic_hash": "33171623485f770c",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/dots-studio-dots-3-note-preview-free/": {
     "url": "/models/dots-studio-dots-3-note-preview-free/",
@@ -950,8 +959,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "da8a2196ebdda0c4",
-    "lastmod": "2026-12-01T04:07:00Z"
+    "semantic_hash": "999aa1fbb7e5de80",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/meta-muse-spark-1-1/": {
     "url": "/models/meta-muse-spark-1-1/",
@@ -1289,11 +1298,11 @@
   "/models/openai-gpt-4-1-nano-batch/": {
     "url": "/models/openai-gpt-4-1-nano-batch/",
     "page_type": "model_detail",
-    "status": "active",
-    "index_policy": "index",
+    "status": "temporarily_missing",
+    "index_policy": "noindex",
     "first_published": "2026-11-24",
-    "semantic_hash": "2bd6d6f7ba948303",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "ce16291459491145",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/openai-gpt-4-1-nano/": {
     "url": "/models/openai-gpt-4-1-nano/",
@@ -1586,11 +1595,11 @@
   "/models/openai-o3-mini-batch/": {
     "url": "/models/openai-o3-mini-batch/",
     "page_type": "model_detail",
-    "status": "active",
-    "index_policy": "index",
+    "status": "temporarily_missing",
+    "index_policy": "noindex",
     "first_published": "2026-11-24",
-    "semantic_hash": "9b3e9c761762bda9",
-    "lastmod": "2026-11-27T06:31:27Z"
+    "semantic_hash": "e49e0d9973c6b480",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/openai-o3/": {
     "url": "/models/openai-o3/",
@@ -1604,11 +1613,11 @@
   "/models/openai-o4-mini-batch/": {
     "url": "/models/openai-o4-mini-batch/",
     "page_type": "model_detail",
-    "status": "active",
-    "index_policy": "index",
+    "status": "temporarily_missing",
+    "index_policy": "noindex",
     "first_published": "2026-11-24",
-    "semantic_hash": "8fc6c872b0c4245f",
-    "lastmod": "2026-11-27T06:31:27Z"
+    "semantic_hash": "ef4d1a85ed5b576c",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/openrouter-auto-code/": {
     "url": "/models/openrouter-auto-code/",
@@ -1640,11 +1649,11 @@
   "/models/particle-ai-particle-1-free/": {
     "url": "/models/particle-ai-particle-1-free/",
     "page_type": "model_detail",
-    "status": "temporarily_missing",
-    "index_policy": "noindex",
+    "status": "active",
+    "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "050e4f64c059ff51",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "a7ae387a6896290f",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/qwen-qwen-2-5-72b-instruct/": {
     "url": "/models/qwen-qwen-2-5-72b-instruct/",
@@ -1778,8 +1787,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "a524a8f80e6877a8",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "53b39b26c1a21810",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/qwen-qwen3-5-flash-02-23/": {
     "url": "/models/qwen-qwen3-5-flash-02-23/",
@@ -1823,8 +1832,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "6934a57e059e4547",
-    "lastmod": "2026-11-25T13:03:51Z"
+    "semantic_hash": "af2256ade322d4c6",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/qwen-qwen3-6-flash/": {
     "url": "/models/qwen-qwen3-6-flash/",
@@ -2024,14 +2033,32 @@
     "semantic_hash": "2b048542a123a3c1",
     "lastmod": "2026-11-25T02:16:34Z"
   },
-  "/models/recursive-flint-v1-0-free/": {
-    "url": "/models/recursive-flint-v1-0-free/",
+  "/models/recursive-flint-latest-free/": {
+    "url": "/models/recursive-flint-latest-free/",
     "page_type": "model_detail",
     "status": "active",
     "index_policy": "index",
+    "first_published": "2026-12-03",
+    "semantic_hash": "c55eeea257edceda",
+    "lastmod": "2026-12-03T04:34:06Z"
+  },
+  "/models/recursive-flint-v1-0-free/": {
+    "url": "/models/recursive-flint-v1-0-free/",
+    "page_type": "model_detail",
+    "status": "temporarily_missing",
+    "index_policy": "noindex",
     "first_published": "2026-11-24",
-    "semantic_hash": "af15a051a4646c64",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "47c1ce68274ab22b",
+    "lastmod": "2026-12-03T04:34:06Z"
+  },
+  "/models/recursive-flint-v1-1-free/": {
+    "url": "/models/recursive-flint-v1-1-free/",
+    "page_type": "model_detail",
+    "status": "active",
+    "index_policy": "index",
+    "first_published": "2026-12-03",
+    "semantic_hash": "c5aa59987b6732c8",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/models/scaledown-toolcall-free/": {
     "url": "/models/scaledown-toolcall-free/",
@@ -2075,8 +2102,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "22c4cc1ab3649482",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "6d32dfd4c2a5040d",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/privacy/": {
     "url": "/privacy/",
@@ -2147,8 +2174,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "8d777f32f3e9a791",
-    "lastmod": "2026-11-30T03:09:23Z"
+    "semantic_hash": "10adfbd8a095f4d9",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/repos/cherryhq-cherry-studio/": {
     "url": "/repos/cherryhq-cherry-studio/",
@@ -2267,15 +2294,6 @@
     "semantic_hash": "57f38339d31f9585",
     "lastmod": "2026-11-25T02:16:34Z"
   },
-  "/repos/kortix-ai-companyos/": {
-    "url": "/repos/kortix-ai-companyos/",
-    "page_type": "repo_detail",
-    "status": "active",
-    "index_policy": "index",
-    "first_published": "2026-11-24",
-    "semantic_hash": "bf520023e677d32a",
-    "lastmod": "2026-11-25T02:16:34Z"
-  },
   "/repos/langfuse-langfuse/": {
     "url": "/repos/langfuse-langfuse/",
     "page_type": "repo_detail",
@@ -2293,6 +2311,15 @@
     "first_published": "2026-11-24",
     "semantic_hash": "f45ba25d9e5634f6",
     "lastmod": "2026-11-25T02:16:34Z"
+  },
+  "/repos/librechat-ai-librechat/": {
+    "url": "/repos/librechat-ai-librechat/",
+    "page_type": "repo_detail",
+    "status": "active",
+    "index_policy": "index",
+    "first_published": "2026-12-03",
+    "semantic_hash": "c51b697894dfa0c5",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/repos/louislam-uptime-kuma/": {
     "url": "/repos/louislam-uptime-kuma/",
@@ -2318,8 +2345,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "62afb9e9e2fe16b4",
-    "lastmod": "2026-11-30T03:09:23Z"
+    "semantic_hash": "c092ea47075bf4d3",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/repos/modsetter-surfsense/": {
     "url": "/repos/modsetter-surfsense/",
@@ -2408,8 +2435,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "4807016b68c5fec0",
-    "lastmod": "2026-11-30T03:09:23Z"
+    "semantic_hash": "c26d1e8b0d60a69a",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/repos/portkey-ai-gateway/": {
     "url": "/repos/portkey-ai-gateway/",
@@ -2445,15 +2472,6 @@
     "index_policy": "index",
     "first_published": "2026-11-24",
     "semantic_hash": "a6a34aa364f53a6e",
-    "lastmod": "2026-11-25T02:16:34Z"
-  },
-  "/repos/tencent-weknora/": {
-    "url": "/repos/tencent-weknora/",
-    "page_type": "repo_detail",
-    "status": "active",
-    "index_policy": "index",
-    "first_published": "2026-11-24",
-    "semantic_hash": "0191cf713b9be43d",
     "lastmod": "2026-11-25T02:16:34Z"
   },
   "/repos/thinkwatchproject-thinkwatch/": {
@@ -2507,8 +2525,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-27",
-    "semantic_hash": "dfe13c22bc820937",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "0a63d13aa84ae417",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/self-hosting/": {
     "url": "/self-hosting/",
@@ -2516,8 +2534,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "a8722034c4c7c502",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "b9e667f211138b90",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/terms/": {
     "url": "/terms/",
@@ -2534,8 +2552,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "5a3ea501bb61dfce",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "61993be9cbfd9e23",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/tools/api-vs-local-llm-calculator/": {
     "url": "/tools/api-vs-local-llm-calculator/",
@@ -2543,8 +2561,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "c89367333985de24",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "1d58f587943bdb40",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/tools/llm-translation-cost-calculator/": {
     "url": "/tools/llm-translation-cost-calculator/",
@@ -2552,8 +2570,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "550cce13faf79424",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "b1a08f703d5fba28",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/tools/n8n-ai-workflow-cost-calculator/": {
     "url": "/tools/n8n-ai-workflow-cost-calculator/",
@@ -2561,8 +2579,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "96a7e3756bed1386",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "ce9b76295ea4d9cf",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/tools/openrouter-cost-calculator/": {
     "url": "/tools/openrouter-cost-calculator/",
@@ -2570,8 +2588,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "52234dfb6afe963e",
-    "lastmod": "2026-12-02T04:26:08Z"
+    "semantic_hash": "4e4182451239f37b",
+    "lastmod": "2026-12-03T04:34:06Z"
   },
   "/zero-cost-stack/": {
     "url": "/zero-cost-stack/",
@@ -2579,8 +2597,26 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "c92dd44ba24807c0",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "c6950a84ea4b3173",
+    "lastmod": "2026-12-03T04:34:06Z"
+  },
+  "/repos/kortix-ai-companyos/": {
+    "url": "/repos/kortix-ai-companyos/",
+    "page_type": "repo_detail",
+    "status": "gone",
+    "index_policy": "noindex",
+    "first_published": "2026-11-24",
+    "semantic_hash": "bf520023e677d32a",
+    "lastmod": "2026-11-25T02:16:34Z"
+  },
+  "/repos/tencent-weknora/": {
+    "url": "/repos/tencent-weknora/",
+    "page_type": "repo_detail",
+    "status": "gone",
+    "index_policy": "noindex",
+    "first_published": "2026-11-24",
+    "semantic_hash": "0191cf713b9be43d",
+    "lastmod": "2026-11-25T02:16:34Z"
   },
   "/repos/dograh-hq-dograh/": {
     "url": "/repos/dograh-hq-dograh/",
