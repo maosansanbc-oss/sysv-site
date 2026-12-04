@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03",
-  "total_raw_endpoints": 469,
+  "updated_at": "2026-12-04",
+  "total_raw_endpoints": 468,
   "raw_breakdown_by_pricing_type": {
+    "paid": 341,
     "limited_free": 12,
-    "paid": 342,
     "batch": 90,
     "media": 15,
     "variable": 9,

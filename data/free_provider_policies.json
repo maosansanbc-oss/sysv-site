@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_utc": "2026-12-03T04:33:40Z",
+  "updated_utc": "2026-12-04T03:43:20Z",
   "note": "Structured cross-provider Free LLM API policy database. Distinguishes permanently free, credit-unlocked free tiers, and time-limited free trials. Never claim verified when stale or unverified.",
   "providers": [
     {
@@ -33,13 +33,13 @@
       "verification_status": "DOC_CHANGED_SIGNAL_STABLE",
       "runtime_availability": "NOT_LIVE_PROBED",
       "source_content_hash": "5e4dbc6bdfaa28d0",
-      "last_checked_utc": "2026-12-03T04:33:40Z",
+      "last_checked_utc": "2026-12-04T03:43:20Z",
       "verification_reason": "doc_html_changed_core_signals_unchanged",
       "policy_signal_hash": "8f5ac553e273a077",
       "consecutive_fetch_errors": 0,
-      "pending_source_hash": "5ac8d15d1e280e77",
+      "pending_source_hash": "7da92ed4970413e1",
       "pending_signal_hash": "8f5ac553e273a077",
-      "drift_detected_utc": "2026-12-03T04:33:40Z"
+      "drift_detected_utc": "2026-12-04T03:43:20Z"
     },
     {
       "id": "google_gemini",
@@ -70,10 +70,10 @@
       "verification_status": "FETCH_ERROR_PERSISTENT",
       "runtime_availability": "NOT_LIVE_PROBED",
       "source_content_hash": "f849843c103ea67e",
-      "last_checked_utc": "2026-12-03T04:33:40Z",
-      "verification_reason": "consecutive_fetch_errors_8",
+      "last_checked_utc": "2026-12-04T03:43:20Z",
+      "verification_reason": "consecutive_fetch_errors_9",
       "policy_signal_hash": "8fb8fef5cc524b1e",
-      "consecutive_fetch_errors": 8
+      "consecutive_fetch_errors": 9
     },
     {
       "id": "groq",
@@ -115,7 +115,7 @@
       "verification_status": "OFFICIAL_DOCS_VERIFIED",
       "runtime_availability": "NOT_LIVE_PROBED",
       "source_content_hash": "e5919df579be0423",
-      "last_checked_utc": "2026-12-03T04:33:40Z",
+      "last_checked_utc": "2026-12-04T03:43:20Z",
       "verification_reason": "ok",
       "policy_signal_hash": "e3b0c44298fc1c14",
       "consecutive_fetch_errors": 0
@@ -151,7 +151,7 @@
       "verification_status": "OFFICIAL_DOCS_VERIFIED",
       "runtime_availability": "NOT_LIVE_PROBED",
       "source_content_hash": "44c02782efd6b6ca",
-      "last_checked_utc": "2026-12-03T04:33:40Z",
+      "last_checked_utc": "2026-12-04T03:43:20Z",
       "verification_reason": "ok",
       "policy_signal_hash": "50537845453cdc1b",
       "consecutive_fetch_errors": 0
@@ -186,13 +186,13 @@
       "verification_status": "DOC_CHANGED_SIGNAL_STABLE",
       "runtime_availability": "NOT_LIVE_PROBED",
       "source_content_hash": "af30062d54eb841e",
-      "last_checked_utc": "2026-12-03T04:33:40Z",
+      "last_checked_utc": "2026-12-04T03:43:20Z",
       "verification_reason": "doc_html_changed_core_signals_unchanged",
       "policy_signal_hash": "07ea1874c07c5656",
       "consecutive_fetch_errors": 0,
-      "pending_source_hash": "04bcba7240bcdb68",
+      "pending_source_hash": "ef13101100b7de7b",
       "pending_signal_hash": "07ea1874c07c5656",
-      "drift_detected_utc": "2026-12-03T04:33:40Z"
+      "drift_detected_utc": "2026-12-04T03:43:20Z"
     }
   ],
   "policy_history": [

@@ -1,9 +1,126 @@
 {
-  "updated_at": "2026-12-03",
-  "snapshot_days": 10,
+  "updated_at": "2026-12-04",
+  "snapshot_days": 11,
   "first_snapshot_date": "2026-11-24",
-  "latest_total_endpoints": 469,
+  "latest_total_endpoints": 468,
   "events": [
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "new_model",
+      "model_id": "minimax/minimax-m4",
+      "name": "MiniMax: MiniMax M4",
+      "slug": "minimax-minimax-m4",
+      "detail": "Added (paid) — In: 0.8 / Out: 3.1 per 1M"
+    },
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "price_hike",
+      "model_id": "ricursiveai/ripple-65b-preview",
+      "name": "Ricursive: Ripple 65B Preview",
+      "slug": "ricursiveai-ripple-65b-preview",
+      "detail": "Input $0.1 -> $0.2, Output $0.3 -> $0.6 per 1M"
+    },
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "price_hike",
+      "model_id": "reflection/beam-1.0-501b-a23b",
+      "name": "Reflection: Beam 1.0 501B A23B",
+      "slug": "reflection-beam-1-0-501b-a23b",
+      "detail": "Input $0.25 -> $0.3, Output $1.0 -> $1.0 per 1M"
+    },
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "price_hike",
+      "model_id": "inclusionai/ling-3.1-flash",
+      "name": "inclusionAI: Ling 3.1 Flash",
+      "slug": "inclusionai-ling-3-1-flash",
+      "detail": "Input $0.075 -> $0.3, Output $0.225 -> $0.9 per 1M"
+    },
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "price_hike",
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "slug": "deepseek-deepseek-pro-latest",
+      "detail": "Input $0.2475 -> $0.2891, Output $4.4 -> $4.4 per 1M"
+    },
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "slug": "deepseek-deepseek-v4-1-flash",
+      "detail": "Input $0.051 -> $0.0505, Output $0.48 -> $0.48 per 1M"
+    },
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "price_hike",
+      "model_id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "slug": "deepseek-deepseek-v4-pro-0813",
+      "detail": "Input $0.2475 -> $0.2891, Output $4.4 -> $4.4 per 1M"
+    },
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "price_hike",
+      "model_id": "nvidia/nemotron-3.5-lightning",
+      "name": "NVIDIA: Nemotron 3.5 Lightning",
+      "slug": "nvidia-nemotron-3-5-lightning",
+      "detail": "Input $0.05 -> $0.06, Output $0.16 -> $0.16 per 1M"
+    },
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "price_hike",
+      "model_id": "sakana/sakana-namazu",
+      "name": "Sakana: Sakana Namazu",
+      "slug": "sakana-sakana-namazu",
+      "detail": "Input $0.95 -> $1.9, Output $4.0 -> $6.0 per 1M"
+    },
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "price_hike",
+      "model_id": "meta/muse-glimmer-30b",
+      "name": "Meta: Muse Glimmer 30B",
+      "slug": "meta-muse-glimmer-30b",
+      "detail": "Input $0.25 -> $0.3, Output $1.1 -> $1.2 per 1M"
+    },
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "slug": "deepseek-deepseek-v4-flash-0731",
+      "detail": "Input $0.13 -> $0.0458, Output $0.23 -> $0.27 per 1M"
+    },
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "price_hike",
+      "model_id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "slug": "deepseek-deepseek-v4-pro",
+      "detail": "Input $0.888188 -> $0.89, Output $1.5082 -> $1.5069 per 1M"
+    },
+    {
+      "date": "2026-12-04",
+      "compared_to": "2026-12-03",
+      "type": "price_drop",
+      "model_id": "qwen/qwen3.5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "slug": "qwen-qwen3-5-9b",
+      "detail": "Input $0.085 -> $0.083, Output $0.125 -> $0.122 per 1M"
+    },
     {
       "date": "2026-12-03",
       "compared_to": "2026-12-02",
