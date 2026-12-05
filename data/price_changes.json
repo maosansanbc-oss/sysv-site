@@ -1,9 +1,198 @@
 {
-  "updated_at": "2026-12-04",
-  "snapshot_days": 11,
+  "updated_at": "2026-12-05",
+  "snapshot_days": 12,
   "first_snapshot_date": "2026-11-24",
-  "latest_total_endpoints": 468,
+  "latest_total_endpoints": 472,
   "events": [
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "new_free",
+      "model_id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "slug": "stealth-tinsel-alpha",
+      "detail": "Added (free) — In: 0.0 / Out: 0.0 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "new_model",
+      "model_id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "slug": "qwen-qwen4-35b-a3b",
+      "detail": "Added (paid) — In: 0.06 / Out: 0.36 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "new_model",
+      "model_id": "anthropic/claude-mythos-5.2",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "slug": "anthropic-claude-mythos-5-2",
+      "detail": "Added (paid) — In: 8.0 / Out: 40.0 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_hike",
+      "model_id": "tencent/hy4",
+      "name": "Tencent: Hy4",
+      "slug": "tencent-hy4",
+      "detail": "Input $0.417 -> $0.834, Output $1.2505 -> $2.501 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "new_model",
+      "model_id": "openai/gpt-5.6-cyber",
+      "name": "OpenAI: GPT-5.6 Cyber",
+      "slug": "openai-gpt-5-6-cyber",
+      "detail": "Added (paid) — In: 12.5 / Out: 75.0 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "new_model",
+      "model_id": "anthropic/claude-mythos-5",
+      "name": "Anthropic: Claude Mythos 5",
+      "slug": "anthropic-claude-mythos-5",
+      "detail": "Added (paid) — In: 10.0 / Out: 50.0 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "new_model",
+      "model_id": "anthropic/claude-mythos-5.1",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "slug": "anthropic-claude-mythos-5-1",
+      "detail": "Added (paid) — In: 10.0 / Out: 50.0 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_drop",
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "slug": "deepseek-deepseek-pro-latest",
+      "detail": "Input $0.2891 -> $0.1307, Output $4.4 -> $4.4 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "slug": "deepseek-deepseek-v4-1-flash",
+      "detail": "Input $0.0505 -> $0.0503, Output $0.48 -> $0.48 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "slug": "deepseek-deepseek-v4-pro-0813",
+      "detail": "Input $0.2891 -> $0.1307, Output $4.4 -> $4.4 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_hike",
+      "model_id": "~deepseek/deepseek-v4-flash-latest",
+      "name": "DeepSeek: DeepSeek V4 Flash Latest",
+      "slug": "deepseek-deepseek-v4-flash-latest",
+      "detail": "Input $0.0456 -> $0.0458, Output $0.27 -> $0.27 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_drop",
+      "model_id": "moonshotai/kimi-k3",
+      "name": "MoonshotAI: Kimi K3",
+      "slug": "moonshotai-kimi-k3",
+      "detail": "Input $0.192 -> $0.192, Output $16.0 -> $15.9 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_drop",
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "slug": "qwen-qwen3-6-35b-a3b",
+      "detail": "Input $0.12 -> $0.111, Output $0.9 -> $0.835 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "slug": "deepseek-deepseek-v4-pro",
+      "detail": "Input $0.89 -> $0.53418, Output $1.5069 -> $1.5639 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_hike",
+      "model_id": "moonshotai/kimi-k2.6",
+      "name": "MoonshotAI: Kimi K2.6",
+      "slug": "moonshotai-kimi-k2-6",
+      "detail": "Input $0.65 -> $0.95, Output $3.41 -> $4.0 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_drop",
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "detail": "Input $0.0765 -> $0.0675, Output $0.255 -> $0.225 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_hike",
+      "model_id": "amazon/nova-2-lite-v1",
+      "name": "Amazon: Nova 2 Lite",
+      "slug": "amazon-nova-2-lite-v1",
+      "detail": "Input $0.3 -> $0.33, Output $2.5 -> $2.75 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_hike",
+      "model_id": "deepseek/deepseek-v3.2",
+      "name": "DeepSeek: DeepSeek V3.2",
+      "slug": "deepseek-deepseek-v3-2",
+      "detail": "Input $0.26 -> $0.259, Output $0.38 -> $0.8 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_hike",
+      "model_id": "openai/gpt-oss-120b",
+      "name": "OpenAI: gpt-oss-120b",
+      "slug": "openai-gpt-oss-120b",
+      "detail": "Input $0.03 -> $0.09, Output $0.187 -> $0.36 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "new_model",
+      "model_id": "tngtech/deepseek-r1t2-chimera",
+      "name": "TNG: DeepSeek R1T2 Chimera",
+      "slug": "tngtech-deepseek-r1t2-chimera",
+      "detail": "Added (paid) — In: 1.0 / Out: 2.625 per 1M"
+    },
+    {
+      "date": "2026-12-05",
+      "compared_to": "2026-12-04",
+      "type": "price_drop",
+      "model_id": "gryphe/mythomax-l2-13b",
+      "name": "MythoMax 13B",
+      "slug": "gryphe-mythomax-l2-13b",
+      "detail": "Input $0.3 -> $0.08, Output $0.5 -> $0.11 per 1M"
+    },
     {
       "date": "2026-12-04",
       "compared_to": "2026-12-03",
