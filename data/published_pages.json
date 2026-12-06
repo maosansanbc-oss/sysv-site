@@ -5,8 +5,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "3a29dad6aab0dd93",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "f4e3bc549f6ae5d9",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/about/": {
     "url": "/about/",
@@ -14,8 +14,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "28622224a680edd3",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "062a67e9c6c85fc2",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/compare/": {
     "url": "/compare/",
@@ -23,8 +23,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "4945581b3939501a",
-    "lastmod": "2026-12-03T04:34:06Z"
+    "semantic_hash": "0d0834da5523515d",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/compare/anthropic-claude-haiku-5-5-vs-deepseek-deepseek-v3-1-terminus/": {
     "url": "/compare/anthropic-claude-haiku-5-5-vs-deepseek-deepseek-v3-1-terminus/",
@@ -362,11 +362,11 @@
   "/compare/mistralai-mistral-large-2407-vs-qwen-qwen2-5-vl-72b-instruct/": {
     "url": "/compare/mistralai-mistral-large-2407-vs-qwen-qwen2-5-vl-72b-instruct/",
     "page_type": "comparison",
-    "status": "active",
-    "index_policy": "index",
+    "status": "archived",
+    "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "0a454ef5afdc7363",
-    "lastmod": "2026-11-27T07:05:32Z"
+    "semantic_hash": "fb51648b55f231a9",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/compare/mistralai-mistral-large-2512-vs-openai-gpt-4-1/": {
     "url": "/compare/mistralai-mistral-large-2512-vs-openai-gpt-4-1/",
@@ -407,11 +407,11 @@
   "/compare/mistralai-mistral-large-vs-qwen-qwen2-5-vl-72b-instruct/": {
     "url": "/compare/mistralai-mistral-large-vs-qwen-qwen2-5-vl-72b-instruct/",
     "page_type": "comparison",
-    "status": "active",
-    "index_policy": "index",
+    "status": "archived",
+    "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "9c9afb083ede9cd4",
-    "lastmod": "2026-11-27T07:05:32Z"
+    "semantic_hash": "898808a393538cfe",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/compare/mistralai-mistral-nemo-vs-qwen-qwen3-30b-a3b-instruct-2507/": {
     "url": "/compare/mistralai-mistral-nemo-vs-qwen-qwen3-30b-a3b-instruct-2507/",
@@ -425,11 +425,11 @@
   "/compare/mistralai-mixtral-8x22b-instruct-vs-qwen-qwen2-5-vl-72b-instruct/": {
     "url": "/compare/mistralai-mixtral-8x22b-instruct-vs-qwen-qwen2-5-vl-72b-instruct/",
     "page_type": "comparison",
-    "status": "active",
-    "index_policy": "index",
+    "status": "archived",
+    "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "15607ae8b86dcd3e",
-    "lastmod": "2026-11-27T07:05:32Z"
+    "semantic_hash": "92d69b691faa1c46",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/compare/mistralai-pixtral-large-2502-vs-qwen-qwen2-5-vl-72b-instruct/": {
     "url": "/compare/mistralai-pixtral-large-2502-vs-qwen-qwen2-5-vl-72b-instruct/",
@@ -509,8 +509,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "51d18fae337d46db",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "a0d8a9fa0746b30d",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/free-llm-apis/": {
     "url": "/free-llm-apis/",
@@ -527,8 +527,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "6acd3452382d3ed4",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "ed40557e8d283c12",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/anthropic-claude-haiku-4-5-batch/": {
     "url": "/models/anthropic-claude-haiku-4-5-batch/",
@@ -599,8 +599,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "16a6d0e639fbc9e8",
-    "lastmod": "2026-11-25T16:07:20Z"
+    "semantic_hash": "43240300c666ae97",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/deepseek-deepseek-r1-0528/": {
     "url": "/models/deepseek-deepseek-r1-0528/",
@@ -698,8 +698,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "ccd39d11a17f1c69",
-    "lastmod": "2026-12-04T03:43:42Z"
+    "semantic_hash": "f2dfe5ce92534834",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/deepseek-deepseek-v4-flash-vision-exp/": {
     "url": "/models/deepseek-deepseek-v4-flash-vision-exp/",
@@ -725,8 +725,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "2692558ad5105959",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "b58f30b8f80353e6",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/deepseek-deepseek-v4-pro/": {
     "url": "/models/deepseek-deepseek-v4-pro/",
@@ -734,8 +734,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "0b6dd0a99ef82294",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "c28cb089f887639c",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/dots-studio-dots-3-note-preview-free/": {
     "url": "/models/dots-studio-dots-3-note-preview-free/",
@@ -833,8 +833,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "c0c41ce1f4c98c28",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "d38b1b5475907cee",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/google-gemini-3-flash-preview/": {
     "url": "/models/google-gemini-3-flash-preview/",
@@ -896,8 +896,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "5fc4fdbc012ccc9a",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "9f8d787d17a5ce48",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/google-gemma-4-31b-it-free/": {
     "url": "/models/google-gemma-4-31b-it-free/",
@@ -1028,11 +1028,11 @@
   "/models/mistralai-devstral-2512/": {
     "url": "/models/mistralai-devstral-2512/",
     "page_type": "model_detail",
-    "status": "active",
-    "index_policy": "index",
+    "status": "temporarily_missing",
+    "index_policy": "noindex",
     "first_published": "2026-11-24",
-    "semantic_hash": "655297933974bec7",
-    "lastmod": "2026-12-04T03:43:42Z"
+    "semantic_hash": "9dd6b634d9d5c731",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/mistralai-ministral-14b-2512/": {
     "url": "/models/mistralai-ministral-14b-2512/",
@@ -1073,11 +1073,11 @@
   "/models/mistralai-mistral-large-2407/": {
     "url": "/models/mistralai-mistral-large-2407/",
     "page_type": "model_detail",
-    "status": "active",
-    "index_policy": "index",
+    "status": "temporarily_missing",
+    "index_policy": "noindex",
     "first_published": "2026-11-24",
-    "semantic_hash": "4fcf7279d0025c78",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "1b18ba71c9de87cd",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/mistralai-mistral-large-2512/": {
     "url": "/models/mistralai-mistral-large-2512/",
@@ -1100,11 +1100,11 @@
   "/models/mistralai-mistral-large/": {
     "url": "/models/mistralai-mistral-large/",
     "page_type": "model_detail",
-    "status": "active",
-    "index_policy": "index",
+    "status": "temporarily_missing",
+    "index_policy": "noindex",
     "first_published": "2026-11-24",
-    "semantic_hash": "3b8a2e50bebd92e1",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "cdf72d9a4ba00113",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/mistralai-mistral-medium-3-1/": {
     "url": "/models/mistralai-mistral-medium-3-1/",
@@ -1154,11 +1154,11 @@
   "/models/mistralai-mistral-saba/": {
     "url": "/models/mistralai-mistral-saba/",
     "page_type": "model_detail",
-    "status": "active",
-    "index_policy": "index",
+    "status": "temporarily_missing",
+    "index_policy": "noindex",
     "first_published": "2026-11-24",
-    "semantic_hash": "dacb1f156509507c",
-    "lastmod": "2026-11-25T07:23:34Z"
+    "semantic_hash": "3e1c1bc2f943e435",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/mistralai-mistral-small-24b-instruct-2501/": {
     "url": "/models/mistralai-mistral-small-24b-instruct-2501/",
@@ -1199,11 +1199,11 @@
   "/models/mistralai-mixtral-8x22b-instruct/": {
     "url": "/models/mistralai-mixtral-8x22b-instruct/",
     "page_type": "model_detail",
-    "status": "active",
-    "index_policy": "index",
+    "status": "temporarily_missing",
+    "index_policy": "noindex",
     "first_published": "2026-11-24",
-    "semantic_hash": "b66c10539876a0e8",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "c46c6f1e6f6ae511",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/mistralai-pixtral-large-2502/": {
     "url": "/models/mistralai-pixtral-large-2502/",
@@ -1373,8 +1373,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "d9ebbb25fb45d552",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "75297b59150dc73e",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/openai-gpt-5-4-nano-batch/": {
     "url": "/models/openai-gpt-5-4-nano-batch/",
@@ -1571,8 +1571,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "5b47ab82eb78c67c",
-    "lastmod": "2026-12-01T04:07:00Z"
+    "semantic_hash": "abbee8f11cacf8e0",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/openai-gpt-oss-safeguard-20b/": {
     "url": "/models/openai-gpt-oss-safeguard-20b/",
@@ -1787,8 +1787,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "622b63fc5f7f051f",
-    "lastmod": "2026-12-04T03:43:42Z"
+    "semantic_hash": "6939501f94a1c3fb",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/qwen-qwen3-5-flash-02-23/": {
     "url": "/models/qwen-qwen3-5-flash-02-23/",
@@ -1832,8 +1832,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "8f55d7c7e8963efe",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "40a828bce4f2a229",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/models/qwen-qwen3-6-flash/": {
     "url": "/models/qwen-qwen3-6-flash/",
@@ -2120,8 +2120,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "4642273d9de740e8",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "104c63d5e83fc6e3",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/privacy/": {
     "url": "/privacy/",
@@ -2408,8 +2408,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "0d50ec2f248216de",
-    "lastmod": "2026-11-25T02:16:34Z"
+    "semantic_hash": "d3068bb90cb2bd71",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/repos/ollama-ollama/": {
     "url": "/repos/ollama-ollama/",
@@ -2552,8 +2552,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-27",
-    "semantic_hash": "0a63d13aa84ae417",
-    "lastmod": "2026-12-03T04:34:06Z"
+    "semantic_hash": "ea3f47dea65d73a7",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/self-hosting/": {
     "url": "/self-hosting/",
@@ -2561,8 +2561,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "ce79c0c29d1674bf",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "e240b8f509a7def4",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/terms/": {
     "url": "/terms/",
@@ -2579,8 +2579,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "f87a0bf473171e14",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "7b4761bb946f9b3b",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/tools/api-vs-local-llm-calculator/": {
     "url": "/tools/api-vs-local-llm-calculator/",
@@ -2588,8 +2588,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "4999a9965fa50afb",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "776b2dc2b3f490dc",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/tools/llm-translation-cost-calculator/": {
     "url": "/tools/llm-translation-cost-calculator/",
@@ -2597,8 +2597,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "b2eaf9a9678b8486",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "4548c74f519f33e3",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/tools/n8n-ai-workflow-cost-calculator/": {
     "url": "/tools/n8n-ai-workflow-cost-calculator/",
@@ -2606,8 +2606,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "f502832ed3711889",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "0a15ba1beaf43f39",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/tools/openrouter-cost-calculator/": {
     "url": "/tools/openrouter-cost-calculator/",
@@ -2615,8 +2615,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "ef4e0ba7eb9c243d",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "16f0f9f17751be0c",
+    "lastmod": "2026-12-06T02:57:49Z"
   },
   "/zero-cost-stack/": {
     "url": "/zero-cost-stack/",

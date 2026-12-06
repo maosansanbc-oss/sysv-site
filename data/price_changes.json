@@ -1,9 +1,72 @@
 {
-  "updated_at": "2026-12-05",
-  "snapshot_days": 12,
+  "updated_at": "2026-12-06",
+  "snapshot_days": 13,
   "first_snapshot_date": "2026-11-24",
-  "latest_total_endpoints": 472,
+  "latest_total_endpoints": 464,
   "events": [
+    {
+      "date": "2026-12-06",
+      "compared_to": "2026-12-05",
+      "type": "price_drop",
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "slug": "moonshotai-kimi-k3-1-pro",
+      "detail": "Input $0.253 -> $0.253, Output $8.8 -> $8.1 per 1M"
+    },
+    {
+      "date": "2026-12-06",
+      "compared_to": "2026-12-05",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "slug": "deepseek-deepseek-v4-flash-0731",
+      "detail": "Input $0.0458 -> $0.06, Output $0.27 -> $0.18 per 1M"
+    },
+    {
+      "date": "2026-12-06",
+      "compared_to": "2026-12-05",
+      "type": "price_hike",
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "slug": "qwen-qwen3-6-35b-a3b",
+      "detail": "Input $0.111 -> $0.116, Output $0.835 -> $0.867 per 1M"
+    },
+    {
+      "date": "2026-12-06",
+      "compared_to": "2026-12-05",
+      "type": "price_hike",
+      "model_id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "slug": "deepseek-deepseek-v4-pro",
+      "detail": "Input $0.53418 -> $0.89, Output $1.5639 -> $1.5069 per 1M"
+    },
+    {
+      "date": "2026-12-06",
+      "compared_to": "2026-12-05",
+      "type": "price_hike",
+      "model_id": "qwen/qwen3.5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "slug": "qwen-qwen3-5-9b",
+      "detail": "Input $0.083 -> $0.085, Output $0.122 -> $0.125 per 1M"
+    },
+    {
+      "date": "2026-12-06",
+      "compared_to": "2026-12-05",
+      "type": "price_drop",
+      "model_id": "openai/gpt-oss-20b",
+      "name": "OpenAI: gpt-oss-20b",
+      "slug": "openai-gpt-oss-20b",
+      "detail": "Input $0.17 -> $0.03, Output $0.36 -> $0.13 per 1M"
+    },
+    {
+      "date": "2026-12-06",
+      "compared_to": "2026-12-05",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-chat",
+      "name": "DeepSeek: DeepSeek V3",
+      "slug": "deepseek-deepseek-chat",
+      "detail": "Input $0.2574 -> $0.32, Output $1.0287 -> $0.89 per 1M"
+    },
     {
       "date": "2026-12-05",
       "compared_to": "2026-12-04",
