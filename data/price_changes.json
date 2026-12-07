@@ -1,9 +1,72 @@
 {
-  "updated_at": "2026-12-06",
-  "snapshot_days": 13,
+  "updated_at": "2026-12-07",
+  "snapshot_days": 14,
   "first_snapshot_date": "2026-11-24",
   "latest_total_endpoints": 464,
   "events": [
+    {
+      "date": "2026-12-07",
+      "compared_to": "2026-12-06",
+      "type": "price_hike",
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "slug": "deepseek-deepseek-pro-latest",
+      "detail": "Input $0.1307 -> $0.3, Output $4.4 -> $4.4 per 1M"
+    },
+    {
+      "date": "2026-12-07",
+      "compared_to": "2026-12-06",
+      "type": "price_drop",
+      "model_id": "z-ai/glm-5.3-flash",
+      "name": "Z.ai: GLM 5.3 Flash",
+      "slug": "z-ai-glm-5-3-flash",
+      "detail": "Input $0.15 -> $0.0356, Output $0.5 -> $0.0815 per 1M"
+    },
+    {
+      "date": "2026-12-07",
+      "compared_to": "2026-12-06",
+      "type": "price_hike",
+      "model_id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "slug": "deepseek-deepseek-v4-pro-0813",
+      "detail": "Input $0.1307 -> $0.3, Output $4.4 -> $4.4 per 1M"
+    },
+    {
+      "date": "2026-12-07",
+      "compared_to": "2026-12-06",
+      "type": "price_hike",
+      "model_id": "openai/gpt-5.6-sol",
+      "name": "OpenAI: GPT-5.6 Sol",
+      "slug": "openai-gpt-5-6-sol",
+      "detail": "Input $5.0 -> $5.5, Output $30.0 -> $33.0 per 1M"
+    },
+    {
+      "date": "2026-12-07",
+      "compared_to": "2026-12-06",
+      "type": "price_hike",
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "slug": "qwen-qwen3-6-35b-a3b",
+      "detail": "Input $0.116 -> $0.12, Output $0.867 -> $0.9 per 1M"
+    },
+    {
+      "date": "2026-12-07",
+      "compared_to": "2026-12-06",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-v3.2",
+      "name": "DeepSeek: DeepSeek V3.2",
+      "slug": "deepseek-deepseek-v3-2",
+      "detail": "Input $0.259 -> $0.28, Output $0.8 -> $0.42 per 1M"
+    },
+    {
+      "date": "2026-12-07",
+      "compared_to": "2026-12-06",
+      "type": "price_drop",
+      "model_id": "google/gemma-3-27b-it",
+      "name": "Google: Gemma 3 27B",
+      "slug": "google-gemma-3-27b-it",
+      "detail": "Input $0.08 -> $0.08, Output $0.45 -> $0.16 per 1M"
+    },
     {
       "date": "2026-12-06",
       "compared_to": "2026-12-05",
