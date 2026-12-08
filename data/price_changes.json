@@ -1,9 +1,162 @@
 {
-  "updated_at": "2026-12-07",
-  "snapshot_days": 14,
+  "updated_at": "2026-12-08",
+  "snapshot_days": 15,
   "first_snapshot_date": "2026-11-24",
-  "latest_total_endpoints": 464,
+  "latest_total_endpoints": 469,
   "events": [
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "new_model",
+      "model_id": "qwen/qwen4-35b-a3b:tee",
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "slug": "qwen-qwen4-35b-a3b-tee",
+      "detail": "Added (paid) — In: 0.039 / Out: 0.29 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "price_hike",
+      "model_id": "inclusionai/lingsante-3.1-air-vl",
+      "name": "inclusionAI: LingSante 3.1 Air VL",
+      "slug": "inclusionai-lingsante-3-1-air-vl",
+      "detail": "Input $0.06 -> $0.12, Output $0.18 -> $0.36 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "price_hike",
+      "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+      "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "slug": "xiaomi-mimo-v2-6-flash-mopd",
+      "detail": "Input $0.25 -> $0.5, Output $0.5 -> $1.0 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "price_drop",
+      "model_id": "thinkingmachines/inkling-2-mini",
+      "name": "Thinking Machines: Inkling 2 Mini",
+      "slug": "thinkingmachines-inkling-2-mini",
+      "detail": "Input $0.06 -> $0.02475, Output $0.24 -> $0.099 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "new_model",
+      "model_id": "thinkingmachines/inkling-2-mini:tee",
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "slug": "thinkingmachines-inkling-2-mini-tee",
+      "detail": "Added (paid) — In: 0.025 / Out: 0.1 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "new_model",
+      "model_id": "inclusionai/ling-3.2-flash",
+      "name": "inclusionAI: Ling 3.2 Flash",
+      "slug": "inclusionai-ling-3-2-flash",
+      "detail": "Added (paid) — In: 0.3 / Out: 0.9 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "new_model",
+      "model_id": "baidu/ernie-5.5-flash-preview",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
+      "slug": "baidu-ernie-5-5-flash-preview",
+      "detail": "Added (paid) — In: 0.28 / Out: 1.13 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "price_hike",
+      "model_id": "~z-ai/glm-flash-latest",
+      "name": "Z.ai: GLM Flash Latest",
+      "slug": "z-ai-glm-flash-latest",
+      "detail": "Input $0.0356 -> $0.0399, Output $0.0815 -> $0.0784 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "price_hike",
+      "model_id": "z-ai/glm-5.3-flash",
+      "name": "Z.ai: GLM 5.3 Flash",
+      "slug": "z-ai-glm-5-3-flash",
+      "detail": "Input $0.0356 -> $0.0399, Output $0.0815 -> $0.0784 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "new_model",
+      "model_id": "z-ai/glm-5.2:tee",
+      "name": "Z.ai: GLM 5.2 (TEE)",
+      "slug": "z-ai-glm-5-2-tee",
+      "detail": "Added (paid) — In: 0.55 / Out: 1.75 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "price_drop",
+      "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "NVIDIA: Nemotron 3 Ultra",
+      "slug": "nvidia-nemotron-3-ultra-550b-a55b",
+      "detail": "Input $0.5 -> $0.25, Output $2.15 -> $2.0 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "price_hike",
+      "model_id": "qwen/qwen3.6-27b",
+      "name": "Qwen: Qwen3.6 27B",
+      "slug": "qwen-qwen3-6-27b",
+      "detail": "Input $0.25 -> $0.25, Output $2.0 -> $2.43 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "new_model",
+      "model_id": "z-ai/glm-5.1:tee",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "slug": "z-ai-glm-5-1-tee",
+      "detail": "Added (paid) — In: 0.85 / Out: 2.75 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "price_drop",
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "detail": "Input $0.0675 -> $0.04455, Output $0.225 -> $0.16335 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "new_model",
+      "model_id": "google/gemma-4-26b-a4b-it:tee",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "slug": "google-gemma-4-26b-a4b-it-tee",
+      "detail": "Added (paid) — In: 0.045 / Out: 0.165 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "price_drop",
+      "model_id": "google/gemma-3-4b-it",
+      "name": "Google: Gemma 3 4B",
+      "slug": "google-gemma-3-4b-it",
+      "detail": "Input $0.05 -> $0.04, Output $0.1 -> $0.05 per 1M"
+    },
+    {
+      "date": "2026-12-08",
+      "compared_to": "2026-12-07",
+      "type": "free_removed",
+      "model_id": "baidu/ernie-5.5-flash-preview:free",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "slug": "baidu-ernie-5-5-flash-preview-free",
+      "detail": "Absent from OpenRouter active free registry"
+    },
     {
       "date": "2026-12-07",
       "compared_to": "2026-12-06",

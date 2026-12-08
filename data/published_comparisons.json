@@ -105,7 +105,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "active"
+    "status": "archived"
   },
   "nvidia-nemotron-3-ultra-550b-a55b-free::particle-ai-particle-1-free": {
     "pair_key": "nvidia-nemotron-3-ultra-550b-a55b-free::particle-ai-particle-1-free",
