@@ -5,8 +5,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "98fd000c87ffe28c",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "a5e0de46b434251a",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/about/": {
     "url": "/about/",
@@ -14,8 +14,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "9b10f71531d0e3a2",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "746355c5b5c8198d",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/": {
     "url": "/compare/",
@@ -77,8 +77,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "b6d8f9e19cda0a8a",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "3ef75157839c429d",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/anthropic-claude-haiku-5-5-vs-qwen-qwen3-coder-flash/": {
     "url": "/compare/anthropic-claude-haiku-5-5-vs-qwen-qwen3-coder-flash/",
@@ -131,8 +131,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "a279291c57184b02",
-    "lastmod": "2026-11-30T03:09:23Z"
+    "semantic_hash": "12332155c586f30b",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/deepseek-deepseek-v3-2-exp-vs-mistralai-codestral-2508/": {
     "url": "/compare/deepseek-deepseek-v3-2-exp-vs-mistralai-codestral-2508/",
@@ -149,8 +149,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "c12b3711ed68dc04",
-    "lastmod": "2026-11-30T03:09:23Z"
+    "semantic_hash": "5aae0f38216dd367",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/deepseek-deepseek-v3-2-exp-vs-qwen-qwen3-coder-flash/": {
     "url": "/compare/deepseek-deepseek-v3-2-exp-vs-qwen-qwen3-coder-flash/",
@@ -203,8 +203,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "18de1f122e1852b6",
-    "lastmod": "2026-12-07T03:06:43Z"
+    "semantic_hash": "5df03a6df9df628c",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/deepseek-deepseek-v3-2-vs-qwen-qwen3-coder-flash/": {
     "url": "/compare/deepseek-deepseek-v3-2-vs-qwen-qwen3-coder-flash/",
@@ -257,8 +257,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "87850e4bf97fdb0c",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "f36a7ad778623de3",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/google-gemma-3-4b-it-vs-mistralai-ministral-3b-2512/": {
     "url": "/compare/google-gemma-3-4b-it-vs-mistralai-ministral-3b-2512/",
@@ -266,8 +266,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "6f529d70b0258490",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "dbdbac878844e1e5",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/google-gemma-3-4b-it-vs-mistralai-ministral-8b-2512/": {
     "url": "/compare/google-gemma-3-4b-it-vs-mistralai-ministral-8b-2512/",
@@ -275,8 +275,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "35770c23e37179cc",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "68d8ffccb1442650",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/google-gemma-3-4b-it-vs-mistralai-mistral-nemo/": {
     "url": "/compare/google-gemma-3-4b-it-vs-mistralai-mistral-nemo/",
@@ -284,8 +284,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "c0bfa80df39cec64",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "86cd37e804dc89e4",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/google-gemma-3-4b-it-vs-mistralai-mistral-small-24b-instruct-2501/": {
     "url": "/compare/google-gemma-3-4b-it-vs-mistralai-mistral-small-24b-instruct-2501/",
@@ -293,8 +293,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "e4cd75458054af53",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "a6ef15cdb657f21f",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/google-gemma-3-4b-it-vs-mistralai-mistral-small-3-2-24b-instruct/": {
     "url": "/compare/google-gemma-3-4b-it-vs-mistralai-mistral-small-3-2-24b-instruct/",
@@ -302,8 +302,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "04d2c42a2810289c",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "64598f8d5054940b",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/google-gemma-3-4b-it-vs-qwen-qwen3-30b-a3b-instruct-2507/": {
     "url": "/compare/google-gemma-3-4b-it-vs-qwen-qwen3-30b-a3b-instruct-2507/",
@@ -311,8 +311,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "2c122b5cdbe08569",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "e6c56a41493e5bef",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/google-gemma-4-26b-a4b-it-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/google-gemma-4-26b-a4b-it-free-vs-particle-ai-particle-1-free/",
@@ -356,8 +356,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "7cc98e2c7923ade2",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "67eeead92f477202",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/compare/mistralai-mistral-large-2407-vs-qwen-qwen2-5-vl-72b-instruct/": {
     "url": "/compare/mistralai-mistral-large-2407-vs-qwen-qwen2-5-vl-72b-instruct/",
@@ -509,8 +509,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "89603b9b245e2204",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "2fbdc4cc035efd1e",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/free-llm-apis/": {
     "url": "/free-llm-apis/",
@@ -518,8 +518,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "03fc43c44769d351",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "83001de0b715a3cf",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/": {
     "url": "/models/",
@@ -527,8 +527,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "59ead63e5b95bde8",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "e677d9240854cbbb",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/anthropic-claude-haiku-4-5-batch/": {
     "url": "/models/anthropic-claude-haiku-4-5-batch/",
@@ -680,8 +680,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "bcaeeb96c308e7ae",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "a15c370fd3c2112c",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/deepseek-deepseek-v4-flash-0731-batch/": {
     "url": "/models/deepseek-deepseek-v4-flash-0731-batch/",
@@ -698,8 +698,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "f2dfe5ce92534834",
-    "lastmod": "2026-12-06T02:57:49Z"
+    "semantic_hash": "a01affc3a2174d80",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/deepseek-deepseek-v4-flash-vision-exp/": {
     "url": "/models/deepseek-deepseek-v4-flash-vision-exp/",
@@ -878,8 +878,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "5328dbe8b9fa7cbe",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "3b7b9e19a102cfc6",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/google-gemma-4-26b-a4b-it-free/": {
     "url": "/models/google-gemma-4-26b-a4b-it-free/",
@@ -896,8 +896,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-12-08",
-    "semantic_hash": "0360a0462410689f",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "589eeaeb695fd23c",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/google-gemma-4-26b-a4b-it/": {
     "url": "/models/google-gemma-4-26b-a4b-it/",
@@ -905,8 +905,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "286d2080a1a515b8",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "0abefac3f0aacece",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/google-gemma-4-31b-it-free/": {
     "url": "/models/google-gemma-4-31b-it-free/",
@@ -916,6 +916,15 @@
     "first_published": "2026-11-24",
     "semantic_hash": "6254f7e1e1b30125",
     "lastmod": "2026-11-25T02:16:34Z"
+  },
+  "/models/google-gemma-4-31b-it-tee/": {
+    "url": "/models/google-gemma-4-31b-it-tee/",
+    "page_type": "model_detail",
+    "status": "active",
+    "index_policy": "index",
+    "first_published": "2026-12-09",
+    "semantic_hash": "5352f75414abec5c",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/google-gemma-4-31b-it/": {
     "url": "/models/google-gemma-4-31b-it/",
@@ -943,6 +952,15 @@
     "first_published": "2026-11-24",
     "semantic_hash": "06a3adeaadfff2a3",
     "lastmod": "2026-11-25T02:16:34Z"
+  },
+  "/models/meta-muse-ember-1-1-free/": {
+    "url": "/models/meta-muse-ember-1-1-free/",
+    "page_type": "model_detail",
+    "status": "active",
+    "index_policy": "index",
+    "first_published": "2026-12-09",
+    "semantic_hash": "1e9bbcfbc63402f8",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/meta-muse-ember/": {
     "url": "/models/meta-muse-ember/",
@@ -1763,6 +1781,15 @@
     "semantic_hash": "680a8b3552ab8762",
     "lastmod": "2026-12-02T04:26:08Z"
   },
+  "/models/qwen-qwen3-5-27b-tee/": {
+    "url": "/models/qwen-qwen3-5-27b-tee/",
+    "page_type": "model_detail",
+    "status": "active",
+    "index_policy": "index",
+    "first_published": "2026-12-09",
+    "semantic_hash": "62ad6c37751b0271",
+    "lastmod": "2026-12-09T03:21:30Z"
+  },
   "/models/qwen-qwen3-5-27b/": {
     "url": "/models/qwen-qwen3-5-27b/",
     "page_type": "model_detail",
@@ -1826,14 +1853,23 @@
     "semantic_hash": "c10d7937bf791cf8",
     "lastmod": "2026-11-25T02:16:34Z"
   },
+  "/models/qwen-qwen3-6-27b-tee/": {
+    "url": "/models/qwen-qwen3-6-27b-tee/",
+    "page_type": "model_detail",
+    "status": "active",
+    "index_policy": "index",
+    "first_published": "2026-12-09",
+    "semantic_hash": "99514c40147792cc",
+    "lastmod": "2026-12-09T03:21:30Z"
+  },
   "/models/qwen-qwen3-6-27b/": {
     "url": "/models/qwen-qwen3-6-27b/",
     "page_type": "model_detail",
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "e21eb5e9aafa4fdf",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "6a2f7cd7c0d8ec81",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/qwen-qwen3-6-35b-a3b/": {
     "url": "/models/qwen-qwen3-6-35b-a3b/",
@@ -1841,8 +1877,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "de3e9e0e7df65761",
-    "lastmod": "2026-12-07T03:06:43Z"
+    "semantic_hash": "88c9cbfe446fd6e2",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/qwen-qwen3-6-flash/": {
     "url": "/models/qwen-qwen3-6-flash/",
@@ -1895,8 +1931,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "cc9d1015646cc67e",
-    "lastmod": "2026-11-25T13:03:51Z"
+    "semantic_hash": "bd25212f3022f53b",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/qwen-qwen3-8-2-4t-a95b/": {
     "url": "/models/qwen-qwen3-8-2-4t-a95b/",
@@ -1916,6 +1952,15 @@
     "semantic_hash": "02988fff0b92531d",
     "lastmod": "2026-11-27T06:31:27Z"
   },
+  "/models/qwen-qwen3-8-27b-tee/": {
+    "url": "/models/qwen-qwen3-8-27b-tee/",
+    "page_type": "model_detail",
+    "status": "active",
+    "index_policy": "index",
+    "first_published": "2026-12-09",
+    "semantic_hash": "c63283260fe4777c",
+    "lastmod": "2026-12-09T03:21:30Z"
+  },
   "/models/qwen-qwen3-8-27b/": {
     "url": "/models/qwen-qwen3-8-27b/",
     "page_type": "model_detail",
@@ -1931,8 +1976,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "5443c63381497956",
-    "lastmod": "2026-11-25T09:29:44Z"
+    "semantic_hash": "c1ff48fa089ed1a4",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/qwen-qwen3-8-max-0902-batch/": {
     "url": "/models/qwen-qwen3-8-max-0902-batch/",
@@ -1967,8 +2012,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "88f28914aafe5636",
-    "lastmod": "2026-11-28T02:58:59Z"
+    "semantic_hash": "a30dbe4de39cc68f",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/qwen-qwen3-coder-flash/": {
     "url": "/models/qwen-qwen3-coder-flash/",
@@ -2099,11 +2144,11 @@
   "/models/stealth-tinsel-alpha/": {
     "url": "/models/stealth-tinsel-alpha/",
     "page_type": "model_detail",
-    "status": "active",
-    "index_policy": "index",
+    "status": "temporarily_missing",
+    "index_policy": "noindex",
     "first_published": "2026-12-05",
-    "semantic_hash": "14090552380c224d",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "f2847f898388fdf6",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/models/typesafe-jev-router/": {
     "url": "/models/typesafe-jev-router/",
@@ -2138,8 +2183,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "d1dc9501436c038a",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "27f66892398ffd41",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/privacy/": {
     "url": "/privacy/",
@@ -2210,8 +2255,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "d3a73bf6ee0ea7f1",
-    "lastmod": "2026-12-07T03:06:43Z"
+    "semantic_hash": "b9ca112e7edccd75",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/repos/cherryhq-cherry-studio/": {
     "url": "/repos/cherryhq-cherry-studio/",
@@ -2579,8 +2624,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "47283d4fd710f8bd",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "763449ed838e9d43",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/terms/": {
     "url": "/terms/",
@@ -2597,8 +2642,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "f7b0818aff94ce4b",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "1eee112d7f1d58c6",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/tools/api-vs-local-llm-calculator/": {
     "url": "/tools/api-vs-local-llm-calculator/",
@@ -2606,8 +2651,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "e63dd31c1396ed34",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "7c934de047311af7",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/tools/llm-translation-cost-calculator/": {
     "url": "/tools/llm-translation-cost-calculator/",
@@ -2615,8 +2660,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "88b048e7311312b6",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "5f56d7579ae6a82e",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/tools/n8n-ai-workflow-cost-calculator/": {
     "url": "/tools/n8n-ai-workflow-cost-calculator/",
@@ -2624,8 +2669,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "336800082ea81864",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "14432627ed22e274",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/tools/openrouter-cost-calculator/": {
     "url": "/tools/openrouter-cost-calculator/",
@@ -2633,8 +2678,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "7848a945eaf0d1eb",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "a24ab15251be6802",
+    "lastmod": "2026-12-09T03:21:30Z"
   },
   "/zero-cost-stack/": {
     "url": "/zero-cost-stack/",

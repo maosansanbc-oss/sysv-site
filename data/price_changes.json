@@ -1,9 +1,207 @@
 {
-  "updated_at": "2026-12-08",
-  "snapshot_days": 15,
+  "updated_at": "2026-12-09",
+  "snapshot_days": 16,
   "first_snapshot_date": "2026-11-24",
-  "latest_total_endpoints": 469,
+  "latest_total_endpoints": 476,
   "events": [
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "new_free",
+      "model_id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "slug": "meta-muse-ember-1-1-free",
+      "detail": "Added (limited_free) — In: 0.0 / Out: 0.0 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "new_model",
+      "model_id": "amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
+      "slug": "amazon-ergo-1-0-tee",
+      "detail": "Added (paid) — In: 0.765 / Out: 2.385 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_hike",
+      "model_id": "thinkingmachines/inkling-2-mini",
+      "name": "Thinking Machines: Inkling 2 Mini",
+      "slug": "thinkingmachines-inkling-2-mini",
+      "detail": "Input $0.02475 -> $0.06, Output $0.099 -> $0.24 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_drop",
+      "model_id": "thinkingmachines/inkling-2-mini:tee",
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "slug": "thinkingmachines-inkling-2-mini-tee",
+      "detail": "Input $0.025 -> $0.0241, Output $0.1 -> $0.0965 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_hike",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "slug": "deepseek-deepseek-v4-1-flash",
+      "detail": "Input $0.0503 -> $0.12, Output $0.48 -> $0.48 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_drop",
+      "model_id": "qwen/qwen3.8-flash",
+      "name": "Qwen: Qwen3.8 Flash",
+      "slug": "qwen-qwen3-8-flash",
+      "detail": "Input $0.15 -> $0.113, Output $0.47 -> $0.382 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_hike",
+      "model_id": "z-ai/glm-5.3-flash",
+      "name": "Z.ai: GLM 5.3 Flash",
+      "slug": "z-ai-glm-5-3-flash",
+      "detail": "Input $0.0399 -> $0.042, Output $0.0784 -> $0.184 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "new_model",
+      "model_id": "qwen/qwen3.8-27b:tee",
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "slug": "qwen-qwen3-8-27b-tee",
+      "detail": "Added (paid) — In: 0.034 / Out: 1.25 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_hike",
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "slug": "deepseek-deepseek-v4-flash-0731",
+      "detail": "Input $0.06 -> $0.0458, Output $0.18 -> $0.27 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_hike",
+      "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "NVIDIA: Nemotron 3 Ultra",
+      "slug": "nvidia-nemotron-3-ultra-550b-a55b",
+      "detail": "Input $0.25 -> $0.6, Output $2.0 -> $2.4 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_drop",
+      "model_id": "qwen/qwen3.7-plus",
+      "name": "Qwen: Qwen3.7 Plus",
+      "slug": "qwen-qwen3-7-plus",
+      "detail": "Input $0.32 -> $0.2208, Output $1.28 -> $0.8808 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_drop",
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "slug": "qwen-qwen3-6-35b-a3b",
+      "detail": "Input $0.12 -> $0.1, Output $0.9 -> $0.9 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_drop",
+      "model_id": "qwen/qwen3.6-27b",
+      "name": "Qwen: Qwen3.6 27B",
+      "slug": "qwen-qwen3-6-27b",
+      "detail": "Input $0.25 -> $0.249, Output $2.43 -> $2.43 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "new_model",
+      "model_id": "qwen/qwen3.6-27b:tee",
+      "name": "Qwen: Qwen3.6 27B (TEE)",
+      "slug": "qwen-qwen3-6-27b-tee",
+      "detail": "Added (paid) — In: 0.249 / Out: 2.43 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_hike",
+      "model_id": "z-ai/glm-5.1:tee",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "slug": "z-ai-glm-5-1-tee",
+      "detail": "Input $0.85 -> $0.94, Output $2.75 -> $2.95 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_hike",
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "detail": "Input $0.04455 -> $0.0765, Output $0.16335 -> $0.2295 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_drop",
+      "model_id": "google/gemma-4-26b-a4b-it:tee",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "slug": "google-gemma-4-26b-a4b-it-tee",
+      "detail": "Input $0.045 -> $0.0433, Output $0.165 -> $0.159 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "new_model",
+      "model_id": "google/gemma-4-31b-it:tee",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "slug": "google-gemma-4-31b-it-tee",
+      "detail": "Added (paid) — In: 0.096 / Out: 0.296 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "new_model",
+      "model_id": "qwen/qwen3.5-27b:tee",
+      "name": "Qwen: Qwen3.5-27B (TEE)",
+      "slug": "qwen-qwen3-5-27b-tee",
+      "detail": "Added (paid) — In: 0.18 / Out: 1.5 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_hike",
+      "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
+      "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+      "slug": "qwen-qwen3-coder-30b-a3b-instruct",
+      "detail": "Input $0.07 -> $0.15, Output $0.28 -> $0.6 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "price_hike",
+      "model_id": "google/gemma-3-4b-it",
+      "name": "Google: Gemma 3 4B",
+      "slug": "google-gemma-3-4b-it",
+      "detail": "Input $0.04 -> $0.05, Output $0.05 -> $0.1 per 1M"
+    },
+    {
+      "date": "2026-12-09",
+      "compared_to": "2026-12-08",
+      "type": "free_removed",
+      "model_id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "slug": "stealth-tinsel-alpha",
+      "detail": "Absent from OpenRouter active free registry"
+    },
     {
       "date": "2026-12-08",
       "compared_to": "2026-12-07",
