@@ -5,8 +5,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "a5e0de46b434251a",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "624e3c5b680571b9",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/about/": {
     "url": "/about/",
@@ -14,8 +14,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "746355c5b5c8198d",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "e880fa949fadf52a",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/": {
     "url": "/compare/",
@@ -23,8 +23,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "fac3f1e07c636352",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "f0aea411855dda20",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/anthropic-claude-haiku-5-5-vs-deepseek-deepseek-v3-1-terminus/": {
     "url": "/compare/anthropic-claude-haiku-5-5-vs-deepseek-deepseek-v3-1-terminus/",
@@ -113,8 +113,8 @@
     "status": "archived",
     "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "52b82c279f7a5c29",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "d4f83d92fce333eb",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/baidu-ernie-5-5-flash-preview-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/baidu-ernie-5-5-flash-preview-free-vs-particle-ai-particle-1-free/",
@@ -122,8 +122,8 @@
     "status": "archived",
     "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "d09d30726e90d0da",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "1ee78e1397ce7fb2",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/deepseek-deepseek-v3-1-terminus-vs-qwen-qwen3-coder-30b-a3b-instruct/": {
     "url": "/compare/deepseek-deepseek-v3-1-terminus-vs-qwen-qwen3-coder-30b-a3b-instruct/",
@@ -134,6 +134,15 @@
     "semantic_hash": "12332155c586f30b",
     "lastmod": "2026-12-09T03:21:30Z"
   },
+  "/compare/deepseek-deepseek-v3-1-terminus-vs-qwen-qwen3-coder-next/": {
+    "url": "/compare/deepseek-deepseek-v3-1-terminus-vs-qwen-qwen3-coder-next/",
+    "page_type": "comparison",
+    "status": "active",
+    "index_policy": "index",
+    "first_published": "2026-12-10",
+    "semantic_hash": "dd375f5218c1dfd9",
+    "lastmod": "2026-12-10T03:49:01Z"
+  },
   "/compare/deepseek-deepseek-v3-2-exp-vs-mistralai-codestral-2508/": {
     "url": "/compare/deepseek-deepseek-v3-2-exp-vs-mistralai-codestral-2508/",
     "page_type": "comparison",
@@ -142,6 +151,15 @@
     "first_published": "2026-12-02",
     "semantic_hash": "f7b6e0912fadfd20",
     "lastmod": "2026-12-02T04:26:08Z"
+  },
+  "/compare/deepseek-deepseek-v3-2-exp-vs-qwen-qwen-2-5-coder-32b-instruct/": {
+    "url": "/compare/deepseek-deepseek-v3-2-exp-vs-qwen-qwen-2-5-coder-32b-instruct/",
+    "page_type": "comparison",
+    "status": "active",
+    "index_policy": "index",
+    "first_published": "2026-12-10",
+    "semantic_hash": "62976f0ec5adfd42",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/deepseek-deepseek-v3-2-exp-vs-qwen-qwen3-coder-30b-a3b-instruct/": {
     "url": "/compare/deepseek-deepseek-v3-2-exp-vs-qwen-qwen3-coder-30b-a3b-instruct/",
@@ -317,20 +335,20 @@
   "/compare/google-gemma-4-26b-a4b-it-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/google-gemma-4-26b-a4b-it-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "active",
-    "index_policy": "index",
+    "status": "archived",
+    "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "adfdf8925af33e8d",
-    "lastmod": "2026-12-03T04:34:06Z"
+    "semantic_hash": "05e84e389507c8c6",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/google-gemma-4-31b-it-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/google-gemma-4-31b-it-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "active",
-    "index_policy": "index",
+    "status": "archived",
+    "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "d9f6e17f75826abc",
-    "lastmod": "2026-12-03T04:34:06Z"
+    "semantic_hash": "166b9010d7a07b1c",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/inclusionai-ling-3-2-flash-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/inclusionai-ling-3-2-flash-free-vs-particle-ai-particle-1-free/",
@@ -338,17 +356,17 @@
     "status": "archived",
     "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "300688626cd2d72a",
-    "lastmod": "2026-12-03T04:34:06Z"
+    "semantic_hash": "a6ea3690c8f5f914",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/liquid-lfm-3-1-7b-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/liquid-lfm-3-1-7b-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "active",
-    "index_policy": "index",
+    "status": "archived",
+    "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "a4f77f02184514a5",
-    "lastmod": "2026-12-03T04:34:06Z"
+    "semantic_hash": "9e00055aef3e58ac",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/mistralai-codestral-2508-vs-qwen-qwen3-coder-30b-a3b-instruct/": {
     "url": "/compare/mistralai-codestral-2508-vs-qwen-qwen3-coder-30b-a3b-instruct/",
@@ -358,6 +376,15 @@
     "first_published": "2026-11-24",
     "semantic_hash": "67eeead92f477202",
     "lastmod": "2026-12-09T03:21:30Z"
+  },
+  "/compare/mistralai-codestral-2508-vs-qwen-qwen3-coder-next/": {
+    "url": "/compare/mistralai-codestral-2508-vs-qwen-qwen3-coder-next/",
+    "page_type": "comparison",
+    "status": "active",
+    "index_policy": "index",
+    "first_published": "2026-12-10",
+    "semantic_hash": "3e80261369be5f0b",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/mistralai-mistral-large-2407-vs-qwen-qwen2-5-vl-72b-instruct/": {
     "url": "/compare/mistralai-mistral-large-2407-vs-qwen-qwen2-5-vl-72b-instruct/",
@@ -443,29 +470,29 @@
   "/compare/nvidia-nemotron-3-5-lightning-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/nvidia-nemotron-3-5-lightning-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "active",
-    "index_policy": "index",
+    "status": "archived",
+    "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "6006ee09331134da",
-    "lastmod": "2026-12-03T04:34:06Z"
+    "semantic_hash": "ac04736bee76edb3",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/nvidia-nemotron-3-5-super-vl-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/nvidia-nemotron-3-5-super-vl-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "active",
-    "index_policy": "index",
+    "status": "archived",
+    "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "121c4a0e7e60a6f3",
-    "lastmod": "2026-12-03T04:34:06Z"
+    "semantic_hash": "a27f52afbdfdfc68",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/nvidia-nemotron-3-ultra-550b-a55b-free-vs-particle-ai-particle-1-free/": {
     "url": "/compare/nvidia-nemotron-3-ultra-550b-a55b-free-vs-particle-ai-particle-1-free/",
     "page_type": "comparison",
-    "status": "active",
-    "index_policy": "index",
+    "status": "archived",
+    "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "eb33295352a16721",
-    "lastmod": "2026-12-03T04:34:06Z"
+    "semantic_hash": "5fb8ec7e3a78867f",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/compare/openai-gpt-4-1-vs-qwen-qwen2-5-vl-72b-instruct/": {
     "url": "/compare/openai-gpt-4-1-vs-qwen-qwen2-5-vl-72b-instruct/",
@@ -491,8 +518,8 @@
     "status": "archived",
     "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "84198e7bc3ac5d1d",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "48e4d51482761a04",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/contact/": {
     "url": "/contact/",
@@ -509,8 +536,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "2fbdc4cc035efd1e",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "473500286af82a8a",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/free-llm-apis/": {
     "url": "/free-llm-apis/",
@@ -518,8 +545,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "83001de0b715a3cf",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "0e9cc1b44008dbc0",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/": {
     "url": "/models/",
@@ -527,8 +554,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "e677d9240854cbbb",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "0c2ea9d4e26ea124",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/anthropic-claude-haiku-4-5-batch/": {
     "url": "/models/anthropic-claude-haiku-4-5-batch/",
@@ -569,11 +596,11 @@
   "/models/baidu-ernie-5-5-flash-preview-free/": {
     "url": "/models/baidu-ernie-5-5-flash-preview-free/",
     "page_type": "model_detail",
-    "status": "temporarily_missing",
-    "index_policy": "noindex",
+    "status": "delisted",
+    "index_policy": "archived",
     "first_published": "2026-11-24",
-    "semantic_hash": "c60ead074d2bea79",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "1b983757ef1b79e5",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/deepseek-deepseek-chat-v3-0324/": {
     "url": "/models/deepseek-deepseek-chat-v3-0324/",
@@ -662,8 +689,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "09e0da47dc03487a",
-    "lastmod": "2026-12-01T04:07:00Z"
+    "semantic_hash": "7fa9d1d3f4898f8f",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/deepseek-deepseek-v4-1-flash-batch/": {
     "url": "/models/deepseek-deepseek-v4-1-flash-batch/",
@@ -698,8 +725,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "a01affc3a2174d80",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "29d4e0b9f956f1b9",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/deepseek-deepseek-v4-flash-vision-exp/": {
     "url": "/models/deepseek-deepseek-v4-flash-vision-exp/",
@@ -725,8 +752,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "6288312b3996d9c1",
-    "lastmod": "2026-12-07T03:06:43Z"
+    "semantic_hash": "d3e96d50703573ef",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/deepseek-deepseek-v4-pro/": {
     "url": "/models/deepseek-deepseek-v4-pro/",
@@ -734,8 +761,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "c28cb089f887639c",
-    "lastmod": "2026-12-06T02:57:49Z"
+    "semantic_hash": "7c213e135dbdd554",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/dots-studio-dots-3-note-preview-free/": {
     "url": "/models/dots-studio-dots-3-note-preview-free/",
@@ -896,8 +923,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-12-08",
-    "semantic_hash": "589eeaeb695fd23c",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "4e1b808a67b479bd",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/google-gemma-4-26b-a4b-it/": {
     "url": "/models/google-gemma-4-26b-a4b-it/",
@@ -905,8 +932,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "0abefac3f0aacece",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "97ea9d23bdc59458",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/google-gemma-4-31b-it-free/": {
     "url": "/models/google-gemma-4-31b-it-free/",
@@ -923,8 +950,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-12-09",
-    "semantic_hash": "5352f75414abec5c",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "c913197839fc0404",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/google-gemma-4-31b-it/": {
     "url": "/models/google-gemma-4-31b-it/",
@@ -932,8 +959,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "d88a5632043afe1b",
-    "lastmod": "2026-11-29T02:57:46Z"
+    "semantic_hash": "f4d90185ebca7ce6",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/inclusionai-ling-3-2-flash-free/": {
     "url": "/models/inclusionai-ling-3-2-flash-free/",
@@ -1676,11 +1703,11 @@
   "/models/particle-ai-particle-1-free/": {
     "url": "/models/particle-ai-particle-1-free/",
     "page_type": "model_detail",
-    "status": "active",
-    "index_policy": "index",
+    "status": "temporarily_missing",
+    "index_policy": "noindex",
     "first_published": "2026-11-24",
-    "semantic_hash": "a7ae387a6896290f",
-    "lastmod": "2026-12-03T04:34:06Z"
+    "semantic_hash": "050e4f64c059ff51",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/qwen-qwen-2-5-72b-instruct/": {
     "url": "/models/qwen-qwen-2-5-72b-instruct/",
@@ -1733,8 +1760,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "dfc162800b9646ad",
-    "lastmod": "2026-11-25T09:29:44Z"
+    "semantic_hash": "10c6c03776c4eddb",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/qwen-qwen3-235b-a22b-thinking-2507/": {
     "url": "/models/qwen-qwen3-235b-a22b-thinking-2507/",
@@ -1787,8 +1814,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-12-09",
-    "semantic_hash": "62ad6c37751b0271",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "64263e97e512e1b9",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/qwen-qwen3-5-27b/": {
     "url": "/models/qwen-qwen3-5-27b/",
@@ -1877,8 +1904,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "88c9cbfe446fd6e2",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "0bdfc1a73a32aad2",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/qwen-qwen3-6-flash/": {
     "url": "/models/qwen-qwen3-6-flash/",
@@ -1931,8 +1958,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "bd25212f3022f53b",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "c35a82dedca25071",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/qwen-qwen3-8-2-4t-a95b/": {
     "url": "/models/qwen-qwen3-8-2-4t-a95b/",
@@ -1958,8 +1985,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-12-09",
-    "semantic_hash": "c63283260fe4777c",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "a6b24a39e5f3d12f",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/qwen-qwen3-8-27b/": {
     "url": "/models/qwen-qwen3-8-27b/",
@@ -2093,8 +2120,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-12-05",
-    "semantic_hash": "c6fc927529425dbc",
-    "lastmod": "2026-12-05T03:06:22Z"
+    "semantic_hash": "651cc9d1bf7ca888",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/models/qwen-qwen4-max/": {
     "url": "/models/qwen-qwen4-max/",
@@ -2183,8 +2210,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "27f66892398ffd41",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "ea97920af1fc8a55",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/privacy/": {
     "url": "/privacy/",
@@ -2390,8 +2417,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-12-03",
-    "semantic_hash": "c51b697894dfa0c5",
-    "lastmod": "2026-12-03T04:34:06Z"
+    "semantic_hash": "529156f92221acf3",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/repos/louislam-uptime-kuma/": {
     "url": "/repos/louislam-uptime-kuma/",
@@ -2615,8 +2642,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-27",
-    "semantic_hash": "ea3f47dea65d73a7",
-    "lastmod": "2026-12-06T02:57:49Z"
+    "semantic_hash": "040ad3fb6a17dac1",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/self-hosting/": {
     "url": "/self-hosting/",
@@ -2624,8 +2651,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "763449ed838e9d43",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "9b196fb0cfb4d89d",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/terms/": {
     "url": "/terms/",
@@ -2642,8 +2669,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "1eee112d7f1d58c6",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "53598312163e406c",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/tools/api-vs-local-llm-calculator/": {
     "url": "/tools/api-vs-local-llm-calculator/",
@@ -2651,8 +2678,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "7c934de047311af7",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "20906468b6f1549d",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/tools/llm-translation-cost-calculator/": {
     "url": "/tools/llm-translation-cost-calculator/",
@@ -2660,8 +2687,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "5f56d7579ae6a82e",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "63b98924dd34be04",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/tools/n8n-ai-workflow-cost-calculator/": {
     "url": "/tools/n8n-ai-workflow-cost-calculator/",
@@ -2669,8 +2696,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "14432627ed22e274",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "30c4fe253a13bd33",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/tools/openrouter-cost-calculator/": {
     "url": "/tools/openrouter-cost-calculator/",
@@ -2678,8 +2705,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "a24ab15251be6802",
-    "lastmod": "2026-12-09T03:21:30Z"
+    "semantic_hash": "67eccfac6eb8ef2e",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/zero-cost-stack/": {
     "url": "/zero-cost-stack/",
@@ -2687,8 +2714,8 @@
     "status": "active",
     "index_policy": "index",
     "first_published": "2026-11-24",
-    "semantic_hash": "c6950a84ea4b3173",
-    "lastmod": "2026-12-08T03:05:04Z"
+    "semantic_hash": "6665f1d33b17d723",
+    "lastmod": "2026-12-10T03:49:01Z"
   },
   "/repos/conductor-oss-conductor/": {
     "url": "/repos/conductor-oss-conductor/",

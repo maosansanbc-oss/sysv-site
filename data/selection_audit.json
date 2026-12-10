@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09",
-  "total_raw_endpoints": 476,
+  "updated_at": "2026-12-10",
+  "total_raw_endpoints": 474,
   "raw_breakdown_by_pricing_type": {
     "media": 18,
-    "limited_free": 12,
-    "paid": 346,
+    "limited_free": 11,
+    "paid": 345,
     "batch": 90,
     "variable": 9,
     "free_router": 1

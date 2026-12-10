@@ -114,7 +114,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "active"
+    "status": "archived"
   },
   "nvidia-nemotron-3-5-lightning-free::particle-ai-particle-1-free": {
     "pair_key": "nvidia-nemotron-3-5-lightning-free::particle-ai-particle-1-free",
@@ -123,7 +123,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "active"
+    "status": "archived"
   },
   "nvidia-nemotron-3-5-super-vl-free::particle-ai-particle-1-free": {
     "pair_key": "nvidia-nemotron-3-5-super-vl-free::particle-ai-particle-1-free",
@@ -132,7 +132,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "active"
+    "status": "archived"
   },
   "google-gemma-4-26b-a4b-it-free::particle-ai-particle-1-free": {
     "pair_key": "google-gemma-4-26b-a4b-it-free::particle-ai-particle-1-free",
@@ -141,7 +141,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "active"
+    "status": "archived"
   },
   "google-gemma-4-31b-it-free::particle-ai-particle-1-free": {
     "pair_key": "google-gemma-4-31b-it-free::particle-ai-particle-1-free",
@@ -150,7 +150,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "active"
+    "status": "archived"
   },
   "liquid-lfm-3-1-7b-free::particle-ai-particle-1-free": {
     "pair_key": "liquid-lfm-3-1-7b-free::particle-ai-particle-1-free",
@@ -159,7 +159,7 @@
     "model_b_id": "particle-ai/particle-1:free",
     "cohort": "Reasoning & Thinking Models",
     "first_published": "2026-11-24",
-    "status": "active"
+    "status": "archived"
   },
   "particle-ai-particle-1-free::recursive-flint-v1-0-free": {
     "pair_key": "particle-ai-particle-1-free::recursive-flint-v1-0-free",
@@ -465,6 +465,33 @@
     "model_b_id": "qwen/qwen3-coder",
     "cohort": "Real-Time Coding & Tool-Calling Models",
     "first_published": "2026-12-02",
+    "status": "active"
+  },
+  "deepseek-deepseek-v3-2-exp::qwen-qwen-2-5-coder-32b-instruct": {
+    "pair_key": "deepseek-deepseek-v3-2-exp::qwen-qwen-2-5-coder-32b-instruct",
+    "slug": "deepseek-deepseek-v3-2-exp-vs-qwen-qwen-2-5-coder-32b-instruct",
+    "model_a_id": "deepseek/deepseek-v3.2-exp",
+    "model_b_id": "qwen/qwen-2.5-coder-32b-instruct",
+    "cohort": "Real-Time Coding & Tool-Calling Models",
+    "first_published": "2026-12-10",
+    "status": "active"
+  },
+  "mistralai-codestral-2508::qwen-qwen3-coder-next": {
+    "pair_key": "mistralai-codestral-2508::qwen-qwen3-coder-next",
+    "slug": "mistralai-codestral-2508-vs-qwen-qwen3-coder-next",
+    "model_a_id": "mistralai/codestral-2508",
+    "model_b_id": "qwen/qwen3-coder-next",
+    "cohort": "Real-Time Coding & Tool-Calling Models",
+    "first_published": "2026-12-10",
+    "status": "active"
+  },
+  "deepseek-deepseek-v3-1-terminus::qwen-qwen3-coder-next": {
+    "pair_key": "deepseek-deepseek-v3-1-terminus::qwen-qwen3-coder-next",
+    "slug": "deepseek-deepseek-v3-1-terminus-vs-qwen-qwen3-coder-next",
+    "model_a_id": "deepseek/deepseek-v3.1-terminus",
+    "model_b_id": "qwen/qwen3-coder-next",
+    "cohort": "Real-Time Coding & Tool-Calling Models",
+    "first_published": "2026-12-10",
     "status": "active"
   }
 }

@@ -1,9 +1,198 @@
 {
-  "updated_at": "2026-12-09",
-  "snapshot_days": 16,
+  "updated_at": "2026-12-10",
+  "snapshot_days": 17,
   "first_snapshot_date": "2026-11-24",
-  "latest_total_endpoints": 476,
+  "latest_total_endpoints": 474,
   "events": [
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "slug": "qwen-qwen4-35b-a3b",
+      "detail": "Input $0.06 -> $0.024, Output $0.36 -> $0.144 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_hike",
+      "model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "slug": "deepseek-deepseek-v4-1-flash-1017",
+      "detail": "Input $0.02 -> $0.045, Output $0.2 -> $0.25 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "slug": "deepseek-deepseek-pro-latest",
+      "detail": "Input $0.3 -> $0.1294, Output $4.4 -> $4.4 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "~z-ai/glm-flash-latest",
+      "name": "Z.ai: GLM Flash Latest",
+      "slug": "z-ai-glm-flash-latest",
+      "detail": "Input $0.0399 -> $0.0356, Output $0.0784 -> $0.0784 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_hike",
+      "model_id": "z-ai/glm-5.3-flash",
+      "name": "Z.ai: GLM 5.3 Flash",
+      "slug": "z-ai-glm-5-3-flash",
+      "detail": "Input $0.042 -> $0.105, Output $0.184 -> $0.34 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_hike",
+      "model_id": "qwen/qwen3.8-27b:tee",
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "slug": "qwen-qwen3-8-27b-tee",
+      "detail": "Input $0.034 -> $0.034, Output $1.25 -> $1.44 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "slug": "deepseek-deepseek-v4-pro-0813",
+      "detail": "Input $0.3 -> $0.1294, Output $4.4 -> $4.4 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "nvidia/nemotron-3.5-lightning",
+      "name": "NVIDIA: Nemotron 3.5 Lightning",
+      "slug": "nvidia-nemotron-3-5-lightning",
+      "detail": "Input $0.06 -> $0.025, Output $0.16 -> $0.1 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "slug": "deepseek-deepseek-v4-flash-0731",
+      "detail": "Input $0.0458 -> $0.06, Output $0.27 -> $0.18 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_hike",
+      "model_id": "thinkingmachines/inkling",
+      "name": "Thinking Machines: Inkling",
+      "slug": "thinkingmachines-inkling",
+      "detail": "Input $1.0 -> $1.25, Output $4.05 -> $5.0625 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "NVIDIA: Nemotron 3 Ultra",
+      "slug": "nvidia-nemotron-3-ultra-550b-a55b",
+      "detail": "Input $0.6 -> $0.3, Output $2.4 -> $1.2 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "slug": "qwen-qwen3-6-35b-a3b",
+      "detail": "Input $0.1 -> $0.117, Output $0.9 -> $0.875 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "slug": "deepseek-deepseek-v4-pro",
+      "detail": "Input $0.89 -> $0.50376, Output $1.5069 -> $1.5004 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "z-ai/glm-5.1",
+      "name": "Z.ai: GLM 5.1",
+      "slug": "z-ai-glm-5-1",
+      "detail": "Input $1.4 -> $0.9394, Output $4.4 -> $2.9524 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "detail": "Input $0.0765 -> $0.04455, Output $0.2295 -> $0.16335 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_hike",
+      "model_id": "google/gemma-4-26b-a4b-it:tee",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "slug": "google-gemma-4-26b-a4b-it-tee",
+      "detail": "Input $0.0433 -> $0.0498, Output $0.159 -> $0.159 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "slug": "google-gemma-4-31b-it",
+      "detail": "Input $0.2 -> $0.1, Output $0.4 -> $0.34 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_hike",
+      "model_id": "google/gemma-4-31b-it:tee",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "slug": "google-gemma-4-31b-it-tee",
+      "detail": "Input $0.096 -> $0.1104, Output $0.296 -> $0.296 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_hike",
+      "model_id": "qwen/qwen3.5-27b:tee",
+      "name": "Qwen: Qwen3.5-27B (TEE)",
+      "slug": "qwen-qwen3-5-27b-tee",
+      "detail": "Input $0.18 -> $0.18, Output $1.5 -> $1.725 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "price_drop",
+      "model_id": "qwen/qwen3-235b-a22b-2507",
+      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+      "slug": "qwen-qwen3-235b-a22b-2507",
+      "detail": "Input $0.14 -> $0.09, Output $0.8 -> $0.55 per 1M"
+    },
+    {
+      "date": "2026-12-10",
+      "compared_to": "2026-12-09",
+      "type": "free_removed",
+      "model_id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "slug": "particle-ai-particle-1-free",
+      "detail": "Absent from OpenRouter active free registry"
+    },
     {
       "date": "2026-12-09",
       "compared_to": "2026-12-08",
