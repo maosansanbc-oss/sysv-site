@@ -1,6 +1,22 @@
 {
   "daily": [
     {
+      "date": "2026-12-12",
+      "fetch_success": null,
+      "fetch_repos_success": null,
+      "publish_success": false,
+      "llm_calls": 0,
+      "llm_failed_calls": 0,
+      "llm_unknown_cost_calls": 0,
+      "llm_tokens_in": 0,
+      "llm_tokens_out": 0,
+      "llm_cost_usd": 0.0,
+      "llm_unknown_cost_reserve_usd": 0.0,
+      "commercial_data_location": "private/commercial_ledger.json (excluded from public repo)",
+      "last_deploy_utc": "2026-12-12T03:34:36Z",
+      "last_deploy_commit": "bfd054e"
+    },
+    {
       "date": "2026-12-11",
       "fetch_success": true,
       "fetch_repos_success": true,
